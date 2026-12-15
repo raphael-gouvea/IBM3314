@@ -1,0 +1,79 @@
+---
+title: "IBM03314: Economia Internacional"
+subtitle: "Prof. Raphael Gouvea / 2027.1 "
+execute:
+  freeze: false
+---
+
+A seguir é apresentado o planejamento de cada aula do semestre. Este planejamento é indicativo e pode ser alterado conforme o progresso da turma.
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(googlesheets4)
+library(gt)
+library(tidyverse)
+gs4_deauth()
+d <- read_sheet("https://docs.google.com/spreadsheets/d/1_Hf4_gSDwxPVb4lY1LZm8tReZCvr5iLFXLIpFIaWPEY/edit?usp=sharing", sheet = "ibm3314_2027_1")
+```
+
+::: column-screen-right
+```{r, echo = FALSE}
+d %>%
+  mutate(
+    Data = as.Date(Data),
+    Seção = ifelse(is.na(Seção), "", Seção)
+  ) %>%
+  gt(locale = "pt-BR") %>% 
+  text_transform(cells_body(columns = c(Preparação)),
+    fn = function(x) {
+      ifelse(is.na(x), fontawesome::fa("book", fill_opacity = 0.1),
+        glue::glue("<a href = {x}>{fontawesome::fa('book')}</a>")
+      )
+    }
+  ) %>%
+  text_transform(cells_body(columns = c(Slides)),
+    fn = function(x) {
+      ifelse(is.na(x), fontawesome::fa("laptop", fill_opacity = 0.1),
+        glue::glue("<a href = {x}>{fontawesome::fa('laptop')}</a>")
+      )
+    }
+  ) %>%
+    text_transform(cells_body(columns = c(`Aula Prática`)),
+    fn = function(x) {
+      ifelse(is.na(x), fontawesome::fa("keyboard", fill_opacity = 0.1),
+        glue::glue("<a href = {x}>{fontawesome::fa('keyboard')}</a>")
+      )
+    }
+  ) %>%
+  text_transform(cells_body(columns = c(Handout)),
+    fn = function(x) {
+      ifelse(is.na(x), fontawesome::fa("file-pdf", fill_opacity = 0.1),
+        glue::glue("<a href = {x}>{fontawesome::fa('file-pdf')}</a>")
+      )
+    }
+  ) %>%
+  text_transform(cells_body(columns = c(Avaliação)),
+    fn = function(x) {
+      ifelse(is.na(x), fontawesome::fa("file-circle-check", fill_opacity = 0.1),
+        glue::glue("<a href = {x}>{fontawesome::fa('file-circle-check')}</a>")
+      )
+    }
+  ) %>%
+  fmt_date(Data, date_style = 9) %>%
+  sub_missing(columns = c(Data, Descrição, Tópico), missing_text = "") %>%
+  cols_align(
+    align = "center", 
+    columns = c(Seção, Preparação, Slides, `Aula Prática`, Handout,Avaliação)
+    ) %>%
+  cols_align(
+    align = "left", 
+    columns = c(Data, Descrição,Tópico)
+    ) %>%   
+  tab_style(
+    style = cell_fill(color = "white"),
+    locations = cells_body()
+  ) %>%
+  tab_options(
+    row.striping.include_table_body = FALSE
+  )
+```
+:::

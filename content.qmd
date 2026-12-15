@@ -1,0 +1,231 @@
+---
+title: "Conteúdo"
+format: html
+---
+
+## 1. Introdução ao curso e revisão
+
+### Aula 1. Plano de Ensino {#lec-1}
+
+📖 Leia o [plano de ensino](/plano_ensino.html)
+
+💻 [Aula 1 -Introdução a IBM02880](/slides/lec-1.html)
+
+### Aula 2. Revisão de Probabilidade e Estatística {#lec-2}
+
+📖 Leia os Capítulos 2 e 3 de Stock e Watson.
+
+ou
+
+📖 Leia os Capítulos 3 e 4 de Huntington-Klein.
+
+**Observação:** A seção 3.5 da 4a Edição de Stock e Watson será coberta em outra aula. Esta seção não está disponível na 1a Edição. 
+
+💻 [Aula 2 - Revisão de Probabilidade e Estatística](/slides/lec-2.html) 
+
+
+## 2. Introdução à Inferência Causal e Experimentos
+
+### Aula 3. Introdução à Inferência Causal {#lec-3}
+
+📖 Leituras principais:
+
+Capítulo 1 de Angrist e Pischke. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/).
+
+Capítulo 13 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf). (Seção 13.1)
+
+📖 Leituras complementares:
+
+Capítulo 1 e Seções 4.1.1 a 4.1.3 de Cunningham, S. [Causal Inference: the mixtape](https://mixtape.scunning.com/). (páginas 1-15 e  119-137).
+
+Capítulos 1, 2 e 5 de Huntington-Klein, N. [The Effect: An Introduction to Research Design and Causality](https://theeffectbook.net/index.html).
+
+Card, D. (2022). [Design-Based Research in Empirical Microeconomics](/documents/Card_2022.pdf). American Economic Review, 112(6), 1773–1781.
+
+💻 [Aula 3 - Introdução à Inferência Causal](/slides/lec-3.html)
+
+
+### Aula 4. Experimentos aleatórios {#lec-4}
+
+📖 Leituras principais:
+
+Capítulo 1 de Angrist e Pischke. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/).
+
+Seções 3.5, 13.1 a 13.3 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).
+
+📖 Leituras complementares:
+
+Ferraz, C., & Finan, F. (2008). [Exposing Corrupt Politicians: The Effects of Brazil’s Publicly Released Audits on Electoral Outcomes](/documents/Ferraz_and_Finan_2008.pdf). Quarterly Journal of Economics, 123(2), 703–745.
+
+Choi, J. J., Laibson, D., & Madrian, B. C. (2010). [Why Does the Law of One Price Fail? An Experiment on Index Mutual Funds](/documents/Choi_et_al_2010.pdf). The Review of Financial Studies, 23(4), 1405–1432.
+
+
+💻 [Aula 4 - Experimentos aleatórios](/slides/lec-4.html)
+
+### Aula Prática 1. Aleatorização {#lab-1}
+
+Para que possamos aproveitar ao máximo as aulas práticas, será muito importante evitarmos problemas técnicos uma vez que eles tendem a consumir muito tempo da aula. Por isso, solicito que todos vocês instalem ou atualizem seus sistemas. No caso do R, precisamos pelo menos da versão R-4.5.2. Como IDE, irei utilizar o [Positron](https://positron.posit.co/download.html) em sala. Vocês podem escolher qual IDE usar, sendo as mais comuns RStudio e VSCode. 
+
+Além disso, a ideia é introduzir os alunos ao [Quarto](https://quarto.org/), um sistema gratuito para produção de trabalhos técnicos em diferentes formatos. Assim, seria muito importante que os alunos **assistam os 5 primeiros minutos do vídeo abaixo antes da aula**. Notem que o vídeo mostra como exportar do arquivo Quarto para um arquivo html. Em sala, exportaremos para pdf,  mas os principios gerais apresentados no vídeo são os mesmos. Para exportar para pdf será necessário fazer a instalação do Tinytex. Para isso, veja a seção *Prerequisites* da [documentação do Quarto para pdf](https://quarto.org/docs/output-formats/pdf-basics.html). 
+
+{{< video https://www.youtube.com/watch?v=_f3latmOhew >}}
+*Observação*: é possível assistir com legendas em português utilizando a opção de tradução automática do youtube.
+
+⌨️ [Aula Prática](/labs/lab-1.html)
+
+## 3. Regressão por MQO 
+
+### Aula 5: Inferência causal baseada em regressões {#lec-5}
+
+📖 Leituras principais:
+
+Capítulo 4 e 5 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).
+
+**Observação**: Na 1a Edição de Stock e Watson, todo o conteúdo é apresentado no capítulo 4.
+
+Capítulo 2 de Angrist e Pischke. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/).
+
+💻 [Aula 5 - Inferência causal baseada em regressões](/slides/lec-5.html)
+
+### Aula 6: Viés de variável omitida {#lec-6}
+
+📖 Leituras principais:
+
+Capítulo 6 e 7 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).
+
+**Observação**: Na 1a Edição de Stock e Watson, todo o conteúdo é apresentado no capítulo 5.
+
+Capítulo 2 e Seção 6.1 de Angrist e Pischke. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/).
+
+💻 [Aula 6 - Viés de variável omitida](/slides/lec-6.html)
+
+### Aula Prática 2 {#lab-2}
+
+⌨️ [Aula Prática](/labs/lab-2.html)
+
+## 4. Dados em Painel
+
+### Aula 7: Dados em painel: efeitos fixos {#lec-7}
+
+📖 Leituras principais:
+
+Seções 10.1 a 10.3 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).
+
+💻 [Aula 7 - Dados em painel: efeitos fixos](/slides/lec-7.html)
+
+### Aula 8: Dados em painel: efeitos fixos de tempo {#lec-8}
+
+📖 Leituras principais:
+
+Seções 10.4 a 10.7 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).
+
+**Observação** A  1^a^ Edição de Stock e Watson não contém material sobre desvios-padrões *"clusterizados"* discutido na seção 10.5 do livro da 5a Edição. 
+
+
+💻 [Aula 8 - Dados em painel: efeitos fixos de tempo](/slides/lec-8.html)
+
+### Aula Prática 3 {#lab-3}
+
+⌨️ [Aula Prática](/labs/lab-3.html)
+
+## 5. Variável Dependente Limitada
+
+### Aula 9: Variável Dependente Binária: LPM {#lec-9}
+
+📖 Leituras principais:
+
+Seção 11.1 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf). 
+
+💻 [Aula 9 - Variável dependente binária: modelo de probabilidade linear](/slides/lec-9.html)
+
+### Aula 10: Variável Dependente Binária: Modelos Não Lineares {#lec-10}
+
+📖 Leituras principais:
+
+Seções 11.2 a 11.5 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).
+
+💻 [Aula 10 - Variável dependente binária: modelos não lineares](/slides/lec-10.html)
+
+## Aula Prática 4 {#lab-4}
+
+⌨️ [Aula Prática](/labs/lab-4.html)
+
+## 6. Variáveis Instrumentais 
+
+### Aula 12: Mostra Científica {#lec-12}
+
+### Aula 13: Mostra Científica - VI e MQ2E {#lec-13}
+
+📖 Leituras principais: 
+
+Capítulo 12 de Stock e Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf).  
+
+Observações: A discussão sobre testes (seção 12.3) não será cobrada em prova.
+
+💻 [Aula 13 - Variável Instrumental](/slides/lec-13.html) 
+
+### Aula 14: Variável Instrumental - LATE {#lec-14}
+
+📖 Leituras principais:
+
+-   Capítulo 3 de Angrist, D. J., Pischke, J. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/). 1st Edition. Princeton University Press. 2015.
+
+💻 [Aula 14 - LATE](/slides/lec-14.html)
+
+### Aula 15: Variável Instrumental - Bartik IV {#lec-15}
+
+- Autor, D., Dorn, D. e Hanson, G. (2013). [The China Syndrome: Local Labor Market Effects of Import Competition in the United States.](/documents/Autor_et_al_2013_ChinaShock.pdf) *American Economic Review*, 103(6): 2121–2168.
+
+- Goldsmith-Pinkham, P., Sorkin, I. e Swift, H. (2020). [Bartik Instruments: What, When, Why, and How.](documents/goldsmith-pinkham2020.pdf) *American Economic Review*, 110(8): 2586–2624.
+
+Borusyak, Kirill, Peter Hull, and Xavier Jaravel. (2025). [A Practical Guide to Shift-Share Instruments.](documents/borusyak-et-al-2025-a-practical-guide-to-shift-share-instruments.pdf) Journal of Economic Perspectives 39 (1): 181–204.
+
+💻 [Aula 15 - Bartik IV](/slides/lec-15.html)
+
+### Aula 16: Diferenças em diferenças {#lec-16}
+
+
+📖 Leituras principais:
+
+Capítulo 5 de Angrist, D. J., Pischke, J. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/). 1st Edition. Princeton University Press. 2015. 
+
+Seções 9.1, 9.2 e 9.6 (menos a subsção de inferência) de Cunningham, S. [Causal Inference: the remix.]()
+
+
+💻 [Aula 16 - Dif in Dif](/slides/lec-16.html)
+
+### Aula 17: *Event-Study* e adoção escalonada {#lec-17}
+
+
+📖 Leituras principais:
+
+Baker, Andrew, Brantly Callaway, Scott Cunningham, Andrew Goodman-Bacon, and Pedro H. C. Sant'Anna. 2026. [Difference-in-Differences Designs: A Practitioner's Guide.](documents/baker_et_al.pdf) Journal of Economic Literature 64 (2): 498–557.
+
+💻 [Aula 17 - Event-Study e adoção escalonada](/slides/lec-17.html)
+
+## 8. Regressão Discontínua 
+
+### Aula 18: Regressão Descontínua Sharp {#lec-18}
+
+📖 Leituras principais: 
+
+-   Seção 4.1 de Angrist, D. J., Pischke, J. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/). 1st Edition. Princeton University Press. 2015. 
+
+- Cattaneo, M. D., Idrobo, N., & Titiunik, R. (2019). [A Practical Introduction to Regression Discontinuity Designs: Foundations](/documents/RDD_Foundations.pdf). Cambridge University Press.  
+
+💻 [Aula 18 - Regressão Descontínua: Sharp](/slides/lec-18.html) 
+
+### Aula 19: Regressão Descontínua Fuzzy {#lec-19}
+
+📖 Leituras principais: 
+
+-   Seção 4.2 de Angrist, D. J., Pischke, J. [Mastering metrics: the path from cause to effect](https://www.masteringmetrics.com/). 1st Edition. Princeton University Press. 2015. 
+
+- Cattaneo, M. D., Idrobo, N., & Titiunik, R. (2024). [A Practical Introduction to Regression Discontinuity Designs: Extensions](/documents/RDD_Extensions.pdf). Cambridge University Press. 
+
+💻 [Aula 19 -  Regressão Discontínua: Fuzzy](/slides/lec-19.html) 
+
+
+::: {style="font-size: 0.875em;"}
+Volte para [Cronograma](/ "Course schedule") ⏎
+:::

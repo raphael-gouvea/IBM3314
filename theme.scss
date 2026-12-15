@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+
+@import 'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&display=swap';
+
+$font-family: "Atkinson Hyperlegible", sans-serif;
+
+// Cor amarela no TOC (sumário à direita): seção ativa, hover e barra lateral
+$toc-color: #F5AC00;
+$toc-active-border: #F5AC00;
+
+/*-- scss:rules --*/
+.sidebar-title {
+  color: white !important;
+}
+// O Quarto só estiliza 2 níveis do TOC; cobre também o terceiro nível
+.sidebar nav[role="doc-toc"] ul > li > ul > li > ul > li > a:hover,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > ul > li > a.active {
+  color: $toc-color !important;
+  border-left: 1px solid $toc-active-border;
+}
+
+// Links da navbar lateral esquerda em amarelo ao passar o mouse
+.sidebar-navigation .sidebar-item a.sidebar-item-text:hover,
+.sidebar-navigation .sidebar-item a.sidebar-item-text:hover > *,
+.sidebar-navigation .sidebar-item .sidebar-item-toggle:hover,
+.sidebar-navigation .sidebar-item .sidebar-item-toggle:hover .bi {
+  color: $toc-color !important;
+}

@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+/.quarto/
+.Renviron
+
+_site/exams/*
+*.Rproj
+**/*.quarto_ipynb
+
+_freeze/

@@ -1,0 +1,219 @@
+---
+format:
+  html: default
+  typst:
+    papersize: a4
+    lang: pt
+    region: BR
+    margin:
+      top: 35mm
+      left: 25mm
+      right: 25mm
+      bottom: 30mm
+    include-in-header:
+      - text: |
+          // Cabeçalho e rodapé (substitui o fancyhdr)
+          #set page(
+            header: [
+              #grid(
+                columns: (1fr, auto),
+                align: (left + bottom, right + bottom),
+                text(size: 12pt, weight: "bold")[
+                  Economia Internacional: IBM3314 \
+                  Semestre - 2027.1
+                ],
+                image("images/ibmec_logo.png", width: 3cm),
+              )
+              #v(-6pt)
+              #line(length: 100%, stroke: 0.4pt)
+            ],
+            header-ascent: 25%,
+            numbering: "1",
+            number-align: center + bottom,
+          )
+          // Links coloridos (equivalente ao colorlinks)
+          #show link: set text(fill: rgb("#1f4e9c"))
+    include-before-body:
+      - text: |
+          // Numeração "1", "2", ... nas subseções, ignorando o nível 1
+          // (equivalente ao \renewcommand{\thesubsection}{\arabic{subsection}})
+          #set heading(numbering: (..n) => {
+            let n = n.pos()
+            if n.len() >= 2 { n.slice(1).map(str).join(".") }
+          })
+freeze: true
+---
+
+# Plano de Ensino {-}
+
+## Informações Gerais
+
+**Professor:** Raphael Gouvea
+
+**Contato:** raphael.gouvea\@professores.ibmec.edu.br (e-mails serão respondidos em até 2 dias úteis)
+
+**Horário das aulas:** Quartas e sextas-feiras, das 09:50 às 11:40
+
+**Local:** A definir
+
+**Acesso ao material da disciplina:** <https://estudante.ibmec.br/login> ou <https://www.ibm0288.raphaelgouvea.com/>
+
+## Aprendizado Esperado
+
+O curso tem como objetivo introduzir os alunos às principais técnicas de inferência causal utilizadas em economia, com ênfase na identificação e avaliação de efeitos causais em contextos empíricos.
+
+Ao final do curso, espera-se que os estudantes compreendam os fundamentos da inferência causal, saibam formular hipóteses causais e aplicar métodos como experimentos aleatórios, diferenças-em-diferenças, variáveis instrumentais e regressões descontínuas, dentre outros.
+
+Além da base teórica, o curso contará com um componente prático no qual os alunos aprenderão a implementar essas técnicas utilizando a linguagem de programação R, desenvolvendo habilidades para análise de dados e interpretação crítica de resultados empíricos.
+
+## Integridade Acadêmica
+
+Espera-se integridade absoluta do estudante em todas as atividades acadêmicas. Integridade implica adesão firme a um conjunto de valores, sendo os mais essenciais à comunidade acadêmica baseados no conceito de honestidade em relação ao próprio esforço intelectual e ao dos outros, bem como na busca livre e aberta pelo conhecimento e na discussão em sala de aula. A integridade acadêmica é esperada não apenas em situações formais da disciplina, mas em todos os relacionamentos e interações vinculados ao processo educacional. A entrega de um trabalho por parte de um estudante indica que o trabalho é de sua autoria e toda assistência externa deve ser devidamente reconhecida.
+
+## Política de Uso de Telas
+
+Há diversas pesquisas convincentes (veja, por exemplo, [aqui](https://www.ibm0288.raphaelgouvea.com/documents/LapBan_SA.pdf), [aqui](https://www.ibm0288.raphaelgouvea.com/documents/LapBan_NYT.pdf), [aqui](https://www.ibm0288.raphaelgouvea.com/documents/LapBan_NewYorker.pdf) ou [aqui](https://www.ibm0288.raphaelgouvea.com/documents/LapBan_NPR.pdf)) mostrando que estudantes universitários aprendem menos e obtêm notas piores quando utilizam computadores, tablets ou celulares durante as aulas, e que o uso de computadores por um estudante também prejudica a aprendizagem dos colegas ao redor. Minha experiência pessoal confirma isso. Esses efeitos negativos ocorrem mesmo quando os computadores são utilizados exclusivamente para anotações (o que raramente acontece). Diante desse cenário, diversas universidades de ponta no Brasil e no exterior têm adotado políticas de proibição ou restrição do uso de tela (veja, por exemplo, [aqui](https://www.ibm0288.raphaelgouvea.com/documents/LapBan_Brazil.pdf) ou [aqui](https://youtu.be/38YOjOnDaS8?si=pULZXjBmyUam6l5h)).
+
+Assim, a política de uso de telas para este curso é que **não será permitido o uso de computadores, tablets, celulares e quaisquer outros dispositivos similares durante as aulas expositivas!** Diferentemente das aulas expositivas, o uso de computadores (mas não de celulares!) será obrigatório nas aulas práticas, pois você irá precisar dele para a realização das atividades. Se você tiver um motivo válido para utilizar seu computador ou tablet em sala (por exemplo, uma deficiência de aprendizagem), podemos discutir uma exceção.
+
+## Política de uso de Inteligência Artificial
+
+### IA, Programação e o Processo de Aprendizado
+
+Ferramentas de IA generativa (como Claude, ChatGPT e GitHub Copilot) tornaram-se parte do ecossistema de programação. No entanto, o uso dessas ferramentas em nossa disciplina deve seguir a lógica de desenvolvimento de competência. Imagine a IA como um estagiário muito rápido, mas ocasionalmente descuidado e sem profundidade teórica. Você é o editor-chefe. Se você não souber estruturar sua análise nem tiver conhecimentos gerais sobre sintaxe, não será capaz de revisar o trabalho da IA. **No final, você é o único responsável por cada linha de código e cada interpretação no seu trabalho.** Se utilizar IA para auxiliar na programação, você deverá declarar isso explicitamente no seu relatório, detalhando como a ferramenta foi utilizada. O uso não declarado será tratado sob a política de integridade acadêmica.
+
+**Recomendação:** Tente resolver os problemas sozinho primeiro. Se travar, use a IA para entender o erro, não para copiar a solução. O verdadeiro aprendizado em R acontece na transição entre o erro e a solução compreendida.
+
+### IA, Produção de Textos e o Processo de Aprendizado
+
+O uso de ferramentas de IA para a redação integral ou parcial de textos (interpretações de resultados e relatórios) é **estritamente proibido**. Escrever não é apenas o ato de relatar um resultado, mas sim o processo fundamental de organizar o pensamento causal e testar a lógica dos seus argumentos. Delegar a escrita à IA significa abdicar da principal ferramenta de aprendizado da disciplina. Textos que apresentem as características típicas de geração automatizada (como generalizações vagas, falta de precisão teórica, estruturas circulares ou referências a conteúdos avançados não abordados na disciplina) serão avaliados com rigor, uma vez que o objetivo das avaliações é medir a sua capacidade de articular ideias e não a habilidade de um algoritmo em prever a próxima palavra provável.
+
+
+## Suporte ao Aluno
+
+O Ibmec está comprometido com a equidade e a inclusão dos nossos alunos. Em caso de dificuldades acadêmicas, emocionais ou de adaptação, os estudantes podem contar com o apoio do setor CASA, que oferece atendimento personalizado ao longo da trajetória universitária. Para mais informações: <https://blog.ibmec.br/noticias/suporte-ao-aluno-com-o-setor-casa-ibmec-insights/>
+
+## Avaliação
+
+As avaliações de aprendizagem do estudante serão expressas por meio das seguintes notas:
+
+* **Avaliação Parcial 1 (AP1):** avaliação individual, realizada em sala de aula e sem consulta (10 pts).
+* **Avaliação Parcial 2 (AP2):** avaliação individual, realizada em sala de aula e sem consulta (10 pts).
+* **Avaliação Continuada (AC):** avaliação individual, composta por uma apresentação e um trabalho aplicado (10 pts).
+* **Avaliação Substitutiva (AS):** avaliação individual, realizada em sala de aula e sem consulta (10 pts). A AS poderá cobrir todo o conteúdo do semestre.
+
+A nota final (NF) do aluno equivale à média ponderada das avaliações parciais AP1, AP2 e AC, com os pesos de 40%, 40% e 20%, respectivamente, ou seja:
+
+$$NF = (0,4 \times AP1) + (0,4 \times AP2) + (0,2 \times AC)$$
+
+Respeitado o limite mínimo de **frequência de 75%**, será considerado aprovado o aluno que obtiver NF igual ou superior a **7 (sete)**.
+
+O aluno poderá se submeter a uma **Avaliação Substitutiva (AS)** nas seguintes situações:
+
+I. Caso tenha ficado impossibilitado de realizar uma das Avaliações Parciais;
+II. Caso tenha obtido NF menor do que 7 (sete);
+III. Caso esteja aprovado, mas deseje aumentar sua NF.
+
+Para os casos previstos no inciso I, a nota da AS substituirá a nota da Avaliação Parcial não realizada. Para os casos previstos nos incisos II e III, a nota da AS substituirá a nota da AP1 ou a da AP2, a que for menor.
+
+## Bibliografia
+
+### Bibliografia Básica
+
+- Stock, James H., and M. Watson. [Introduction to econometrics](https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf). Fourth edition, global edition. Pearson. 2020
+
+- Stock, James H., e M. Watson. Econometria. 1ª edição. Pearson. 2004 (_disponível na biblioteca_).
+
+**Observação:** A 1ª edição pode ser utilizada pelo estudante sem maiores consequências, uma vez que os conteúdos introduzidos na versão mais atual serão discutidos em sala e sinalizados pelo professor.
+
+-   Angrist, D. J., Pischke, J. [Mastering metrics: the path from cause to effect](/documents/MasteringMetrics_book.pdf). 1st Edition. Princeton University Press. 2015.
+
+
+### Bibliografia Complementar
+
+-   Angrist, D. J., Pischke, J. [Mostly Harmless Econometrics: An Empiricist's Companion](https://www.mostlyharmlesseconometrics.com/). 1st Edition. Princeton University Press. 2009.
+
+-   Cunningham, S. [Causal Inference: the mixtape](https://mixtape.scunning.com/). Yale University Press. 1st Edition. 2021.
+
+- Huntington-Klein, N. [The Effect: An Introduction to Research Design and Causality](https://theeffectbook.net/index.html). Chapman & Hall. 2nd Edition. 2025.
+
+
+## Conteúdo Programático
+
+O curso está organizado em oito seções temáticas, cuja distribuição ao longo do semestre é apresentada no cronograma.
+
+**Seção 1 -- Revisão de probabilidade e estatística.** Variáveis aleatórias e distribuições de probabilidade. Esperança e variância condicional, Lei dos Grandes Números e Teorema Central do Limite. Propriedades de estimadores, erro-padrão, testes de hipóteses, valor-p e intervalos de confiança.
+
+**Seção 2 -- Introdução à inferência causal e experimentos aleatórios.** Desenho de pesquisa e identificação. Correlação versus causalidade. Modelo de resultados potenciais (Rubin). O problema fundamental da inferência causal. As hipóteses de SUTVA e independência condicional. Viés de seleção, aleatorização como solução. Ameaças à validade interna e externa em estudos experimentais.
+
+**Seção 3 -- Inferência causal baseada em regressões.** Modelo de regressão linear simples e múltipla. Estimador de MQO e suas propriedades. Erros-padrão robustos à heterocedasticidade e inferência estatística. Viés de variável omitida. Hipóteses necessárias para interpretação causal. Hipótese de independência condicional, distinção entre controles bons e ruins e problema da multicolinearidade.
+
+**Seção 4 -- Dados em painel.** Estrutura de dados em painel. Modelos em primeiras diferenças, efeitos fixos de entidade e de tempo e o modelo de efeitos fixos duplos.Hipóteses de identificação, correlação serial dos resíduos e erros-padrão clusterizados.
+
+**Seção 5 -- Variável dependente limitada.** Modelo de probabilidade linear e interpretação dos coeficientes estimados. Modelos não lineares probit e logit. Estimação por máxima verossimilhança, inferência e medidas de ajuste.
+
+**Seção 6 -- Variáveis instrumentais.** Condições de relevância e exogeneidade dos instrumentos. Mínimos quadrados em dois estágios (MQ2E). Identificação e sobreidentificação. Instrumento Bartik.
+
+**Seção 7 -- Diferenças-em-diferenças.** Estimador DD 2x2. Hipótese de tendências paralelas e equivalência com o modelo de efeitos fixos duplos. Estimar DD 2xT (*event study*). Os problemas do estimador de efeitos fixos duplos sob adoção escalonada. DD com tratamento contínuo.
+
+**Seção 8 -- Regressão descontínua.** Regressão discontínua *sharp*. Hipótese de suavidade, identificação do efeito causal local e escolha de forma funcional. Regressão discontínua *fuzzy*, variáveis instrumentais e testes de validação do desenho de pesquisa. Efeito tratamento local.
+
+[**Clique aqui**](https://www.ibm0288.raphaelgouvea.com/documents/calendario_IBMEC_2026_2.pdf) **para calendário acadêmico completo do IBMEC.**
+
+::: {.content-visible when-format="typst"}
+
+```{=typst}
+#pagebreak()
+```
+
+### Cronograma
+
+A seguir é apresentado o planejamento de cada aula do semestre. Este planejamento é indicativo e pode ser alterado conforme o progresso da turma. Para acessar o material de preparação, consulte o portal do estudante ou o site do curso.
+
+```{r, echo = FALSE, message = FALSE, warning = FALSE}
+library(googlesheets4)
+library(tidyverse)
+gs4_deauth()
+d <- read_sheet("https://docs.google.com/spreadsheets/d/1_Hf4_gSDwxPVb4lY1LZm8tReZCvr5iLFXLIpFIaWPEY/edit?usp=sharing", sheet = "ibm3314_2027_1")
+
+# O R só prepara os dados; a formatação da tabela fica no Typst.
+meses <- c("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+           "agosto", "setembro", "outubro", "novembro", "dezembro")
+
+d |>
+  select(Seção:Tópico) |>
+  mutate(
+    Data = as.Date(Data),
+    Data = ifelse(
+      is.na(Data), "",
+      paste(as.integer(format(Data, "%d")), "de", meses[as.integer(format(Data, "%m"))])
+    ),
+    across(everything(), \(x) replace_na(as.character(x), ""))
+  ) |>
+  write_csv("cronograma.csv")
+```
+
+```{=typst}
+#let dados = csv("cronograma.csv")
+#let cab = dados.first()
+#let linhas = dados.slice(1)
+
+#{
+  set text(size: 8pt)
+  set par(justify: false)
+  table(
+    columns: (auto, auto, 1fr, 1fr),
+    align: (x, y) => if x == 0 { center + horizon } else { left + horizon },
+    inset: (x: 5pt, y: 4pt),
+    stroke: (x, y) => (
+      top: if y == 0 { 1pt } else { 0.4pt + luma(200) },
+      bottom: if y == 0 { 1pt } else if y == linhas.len() { 1pt },
+    ),
+    // table.header se repete no topo de cada página (como o longtable)
+    table.header(..cab.map(h => strong(h))),
+    ..linhas.flatten(),
+  )
+}
+```
+
+:::

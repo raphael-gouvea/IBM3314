@@ -1,0 +1,72 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: "pt-br"
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      #dark: [cosmo, theme-dark.scss]
+    linkcolor: "#F5AC00"
+    mainfont: "Atkinson Hyperlegible"
+    code-copy: true
+    code-overflow: wrap
+    toc: true
+
+website:
+  announcement:
+    icon: info-square-fill
+    dismissable: false
+    content: "**Aviso** - O uso de celulares, computadores ou outros dispositivos eletrônicos não é permitido durante as aulas expositivas!"
+    type: primary
+    position: below-navbar
+
+  title: "IBM3314 - Economia Internacional"
+  description: "Homepage para IBM3314 - Economia Internacional no IBMEC-Brasília, 2027.1."
+  page-navigation: true
+  open-graph: true
+
+  page-footer:
+    right: "Página feita em [Quarto](https://quarto.org/)."
+    left: "&copy; Copyright 2027, Raphael Gouvea"
+    background: "#1234FF"
+
+  sidebar:
+    background: "#1234FF"
+    linkcolor: "#F5AC00"
+    logo: "images/ibm0288_hex.png"
+    pinned: true
+    align: center
+    style: "docked"
+    search: true
+    collapse-level: 1
+    contents:
+      - href: index.qmd
+        text: Cronograma
+      - href: plano_ensino.qmd
+        text: Plano de Ensino
+      # - href: exams.qmd
+      #   text: Avaliações
+      # - href: project-description.qmd
+      #   text: Projeto Final
+      - href: content.qmd
+        text: Conteúdo
+      # - section: Exercícios
+      #   contents:
+      #     - href: homeworks/hw-1.qmd
+      #       text: Exercício 1
+      #     - href: homeworks/hw-2.qmd
+      #       text: Exercício 2
+      #     - href: homeworks/hw-3.qmd
+      #       text: Exercício 3
+      #     - href: homeworks/hw-4.qmd
+      #       text: Exercício 4
+      #     - href: homeworks/hw-5.qmd
+      #       text: Exercício 5
+      #     - href: homeworks/hw-6.qmd
+      #       text: Exercício 6
+      #     - href: homeworks/extra.qmd
+      #       text: Apresentações - nota extra
+freeze: auto

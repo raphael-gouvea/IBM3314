@@ -1,0 +1,11 @@
+# Tudo nesta pasta é renderizado APENAS em revealjs.
+# `html: false` desativa o formato html herdado do _quarto.yml do projeto,
+# evitando que os slides saiam como página normal ou apareça "Other Formats".
+format:
+  revealjs:
+    theme: slides.scss
+    transition: fade
+    slide-number: true
+  typst:
+    toc: false
+    number-sections: true

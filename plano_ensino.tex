@@ -1,0 +1,536 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  pt,
+  a4paper,
+]{article}
+\usepackage{xcolor}
+\usepackage[top=35mm,left=25mm,right=25mm,bottom=30mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off]{babel}
+\else
+\usepackage[bidi=default,shorthands=off]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{longtable}
+\usepackage{colortbl}
+\usepackage{array}
+\usepackage{anyfontsize}
+\usepackage{multirow}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\setlength{\headheight}{26pt}
+\fancyhf{}
+\rhead{\includegraphics[width=3cm]{images/ibmec_logo.png}}
+\lhead{\large \bf  Economia Internacional: IBM3314 \\  Semestre - 2027.1}
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \rhead{\includegraphics[width=3cm]{images/ibmec_logo.png}}
+  \lhead{\large \bf  Economia Internacional: IBM0288 \\  Semestre - 2027.1}
+  \cfoot{\thepage}
+  \renewcommand{\headrulewidth}{0.4pt}
+}
+\renewcommand{\thesubsection}{\arabic{subsection}}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Índice}
+\else
+  \newcommand\contentsname{Índice}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{Lista de Figuras}
+\else
+  \newcommand\listfigurename{Lista de Figuras}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{Lista de Tabelas}
+\else
+  \newcommand\listtablename{Lista de Tabelas}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figura}
+\else
+  \newcommand\figurename{Figura}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Tabela}
+\else
+  \newcommand\tablename{Tabela}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listagem}
+\newcommand*\listoflistings{\listof{codelisting}{Lista de Listagens}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdflang={pt-br},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\author{}
+\date{}
+\begin{document}
+
+
+\section*{Plano de Ensino}\label{plano-de-ensino}
+\addcontentsline{toc}{section}{Plano de Ensino}
+
+\subsection{Informações Gerais}\label{informauxe7uxf5es-gerais}
+
+\textbf{Professor:} Raphael Gouvea
+
+\textbf{Contato:} raphael.gouvea@professores.ibmec.edu.br (e-mails serão
+respondidos em até 2 dias úteis)
+
+\textbf{Horário das aulas:} Quartas e sextas-feiras, das 09:50 às 11:40
+
+\textbf{Local:} A definir
+
+\textbf{Acesso ao material da disciplina:}
+\url{https://estudante.ibmec.br/login} ou
+\url{https://www.ibm0288.raphaelgouvea.com/}
+
+\subsection{Aprendizado Esperado}\label{aprendizado-esperado}
+
+O curso tem como objetivo introduzir os alunos às principais técnicas de
+inferência causal utilizadas em economia, com ênfase na identificação e
+avaliação de efeitos causais em contextos empíricos.
+
+Ao final do curso, espera-se que os estudantes compreendam os
+fundamentos da inferência causal, saibam formular hipóteses causais e
+aplicar métodos como experimentos aleatórios, diferenças-em-diferenças,
+variáveis instrumentais e regressões descontínuas, dentre outros.
+
+Além da base teórica, o curso contará com um componente prático no qual
+os alunos aprenderão a implementar essas técnicas utilizando a linguagem
+de programação R, desenvolvendo habilidades para análise de dados e
+interpretação crítica de resultados empíricos.
+
+\subsection{Integridade Acadêmica}\label{integridade-acaduxeamica}
+
+Espera-se integridade absoluta do estudante em todas as atividades
+acadêmicas. Integridade implica adesão firme a um conjunto de valores,
+sendo os mais essenciais à comunidade acadêmica baseados no conceito de
+honestidade em relação ao próprio esforço intelectual e ao dos outros,
+bem como na busca livre e aberta pelo conhecimento e na discussão em
+sala de aula. A integridade acadêmica é esperada não apenas em situações
+formais da disciplina, mas em todos os relacionamentos e interações
+vinculados ao processo educacional. A entrega de um trabalho por parte
+de um estudante indica que o trabalho é de sua autoria e toda
+assistência externa deve ser devidamente reconhecida.
+
+\subsection{Política de Uso de Telas}\label{poluxedtica-de-uso-de-telas}
+
+Há diversas pesquisas convincentes (veja, por exemplo,
+\href{https://www.ibm0288.raphaelgouvea.com/documents/LapBan_SA.pdf}{aqui},
+\href{https://www.ibm0288.raphaelgouvea.com/documents/LapBan_NYT.pdf}{aqui},
+\href{https://www.ibm0288.raphaelgouvea.com/documents/LapBan_NewYorker.pdf}{aqui}
+ou
+\href{https://www.ibm0288.raphaelgouvea.com/documents/LapBan_NPR.pdf}{aqui})
+mostrando que estudantes universitários aprendem menos e obtêm notas
+piores quando utilizam computadores, tablets ou celulares durante as
+aulas, e que o uso de computadores por um estudante também prejudica a
+aprendizagem dos colegas ao redor. Minha experiência pessoal confirma
+isso. Esses efeitos negativos ocorrem mesmo quando os computadores são
+utilizados exclusivamente para anotações (o que raramente acontece).
+Diante desse cenário, diversas universidades de ponta no Brasil e no
+exterior têm adotado políticas de proibição ou restrição do uso de tela
+(veja, por exemplo,
+\href{https://www.ibm0288.raphaelgouvea.com/documents/LapBan_Brazil.pdf}{aqui}
+ou \href{https://youtu.be/38YOjOnDaS8?si=pULZXjBmyUam6l5h}{aqui}).
+
+Assim, a política de uso de telas para este curso é que \textbf{não será
+permitido o uso de computadores, tablets, celulares e quaisquer outros
+dispositivos similares durante as aulas expositivas!} Diferentemente das
+aulas expositivas, o uso de computadores (mas não de celulares!) será
+obrigatório nas aulas práticas, pois você irá precisar dele para a
+realização das atividades. Se você tiver um motivo válido para utilizar
+seu computador ou tablet em sala (por exemplo, uma deficiência de
+aprendizagem), podemos discutir uma exceção.
+
+\subsection{Política de uso de Inteligência
+Artificial}\label{poluxedtica-de-uso-de-inteliguxeancia-artificial}
+
+\subsubsection{IA, Programação e o Processo de
+Aprendizado}\label{ia-programauxe7uxe3o-e-o-processo-de-aprendizado}
+
+Ferramentas de IA generativa (como Claude, ChatGPT e GitHub Copilot)
+tornaram-se parte do ecossistema de programação. No entanto, o uso
+dessas ferramentas em nossa disciplina deve seguir a lógica de
+desenvolvimento de competência. Imagine a IA como um estagiário muito
+rápido, mas ocasionalmente descuidado e sem profundidade teórica. Você é
+o editor-chefe. Se você não souber estruturar sua análise nem tiver
+conhecimentos gerais sobre sintaxe, não será capaz de revisar o trabalho
+da IA. \textbf{No final, você é o único responsável por cada linha de
+código e cada interpretação no seu trabalho.} Se utilizar IA para
+auxiliar na programação, você deverá declarar isso explicitamente no seu
+relatório, detalhando como a ferramenta foi utilizada. O uso não
+declarado será tratado sob a política de integridade acadêmica.
+
+\textbf{Recomendação:} Tente resolver os problemas sozinho primeiro. Se
+travar, use a IA para entender o erro, não para copiar a solução. O
+verdadeiro aprendizado em R acontece na transição entre o erro e a
+solução compreendida.
+
+\subsubsection{IA, Produção de Textos e o Processo de
+Aprendizado}\label{ia-produuxe7uxe3o-de-textos-e-o-processo-de-aprendizado}
+
+O uso de ferramentas de IA para a redação integral ou parcial de textos
+(interpretações de resultados e relatórios) é \textbf{estritamente
+proibido}. Escrever não é apenas o ato de relatar um resultado, mas sim
+o processo fundamental de organizar o pensamento causal e testar a
+lógica dos seus argumentos. Delegar a escrita à IA significa abdicar da
+principal ferramenta de aprendizado da disciplina. Textos que apresentem
+as características típicas de geração automatizada (como generalizações
+vagas, falta de precisão teórica, estruturas circulares ou referências a
+conteúdos avançados não abordados na disciplina) serão avaliados com
+rigor, uma vez que o objetivo das avaliações é medir a sua capacidade de
+articular ideias e não a habilidade de um algoritmo em prever a próxima
+palavra provável.
+
+\subsection{Suporte ao Aluno}\label{suporte-ao-aluno}
+
+O Ibmec está comprometido com a equidade e a inclusão dos nossos alunos.
+Em caso de dificuldades acadêmicas, emocionais ou de adaptação, os
+estudantes podem contar com o apoio do setor CASA, que oferece
+atendimento personalizado ao longo da trajetória universitária. Para
+mais informações:
+\url{https://blog.ibmec.br/noticias/suporte-ao-aluno-com-o-setor-casa-ibmec-insights/}
+
+\subsection{Avaliação}\label{avaliauxe7uxe3o}
+
+As avaliações de aprendizagem do estudante serão expressas por meio das
+seguintes notas:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Avaliação Parcial 1 (AP1):} avaliação individual, realizada em
+  sala de aula e sem consulta (10 pts).
+\item
+  \textbf{Avaliação Parcial 2 (AP2):} avaliação individual, realizada em
+  sala de aula e sem consulta (10 pts).
+\item
+  \textbf{Avaliação Continuada (AC):} avaliação individual, composta por
+  uma apresentação e um trabalho aplicado (10 pts).
+\item
+  \textbf{Avaliação Substitutiva (AS):} avaliação individual, realizada
+  em sala de aula e sem consulta (10 pts). A AS poderá cobrir todo o
+  conteúdo do semestre.
+\end{itemize}
+
+A nota final (NF) do aluno equivale à média ponderada das avaliações
+parciais AP1, AP2 e AC, com os pesos de 40\%, 40\% e 20\%,
+respectivamente, ou seja:
+
+\[NF = (0,4 \times AP1) + (0,4 \times AP2) + (0,2 \times AC)\]
+
+Respeitado o limite mínimo de \textbf{frequência de 75\%}, será
+considerado aprovado o aluno que obtiver NF igual ou superior a
+\textbf{7 (sete)}.
+
+O aluno poderá se submeter a uma \textbf{Avaliação Substitutiva (AS)}
+nas seguintes situações:
+
+I. Caso tenha ficado impossibilitado de realizar uma das Avaliações
+Parciais;\\
+II. Caso tenha obtido NF menor do que 7 (sete);\\
+III. Caso esteja aprovado, mas deseje aumentar sua NF.
+
+Para os casos previstos no inciso I, a nota da AS substituirá a nota da
+Avaliação Parcial não realizada. Para os casos previstos nos incisos II
+e III, a nota da AS substituirá a nota da AP1 ou a da AP2, a que for
+menor.
+
+\subsection{Bibliografia}\label{bibliografia}
+
+\subsubsection{Bibliografia Básica}\label{bibliografia-buxe1sica}
+
+\begin{itemize}
+\item
+  Stock, James H., and M. Watson.
+  \href{https://www.sea-stat.com/wp-content/uploads/2020/08/James-H.-Stock-Mark-W.-Watson-Introduction-to-Econometrics-Global-Edition-Pearson-Education-Limited-2020.pdf}{Introduction
+  to econometrics}. Fourth edition, global edition. Pearson. 2020
+\item
+  Stock, James H., e M. Watson. Econometria. 1ª edição. Pearson. 2004
+  (\emph{disponível na biblioteca}).
+\end{itemize}
+
+\textbf{Observação:} A 1ª edição pode ser utilizada pelo estudante sem
+maiores consequências, uma vez que os conteúdos introduzidos na versão
+mais atual serão discutidos em sala e sinalizados pelo professor.
+
+\begin{itemize}
+\tightlist
+\item
+  Angrist, D. J., Pischke, J.
+  \href{./documents/MasteringMetrics_book.pdf}{Mastering metrics: the
+  path from cause to effect}. 1st Edition. Princeton University Press.
+  2015.
+\end{itemize}
+
+\subsubsection{Bibliografia
+Complementar}\label{bibliografia-complementar}
+
+\begin{itemize}
+\item
+  Angrist, D. J., Pischke, J.
+  \href{https://www.mostlyharmlesseconometrics.com/}{Mostly Harmless
+  Econometrics: An Empiricist's Companion}. 1st Edition. Princeton
+  University Press. 2009.
+\item
+  Cunningham, S. \href{https://mixtape.scunning.com/}{Causal Inference:
+  the mixtape}. Yale University Press. 1st Edition. 2021.
+\item
+  Huntington-Klein, N. \href{https://theeffectbook.net/index.html}{The
+  Effect: An Introduction to Research Design and Causality}. Chapman \&
+  Hall. 2nd Edition. 2025.
+\end{itemize}
+
+\subsection{Conteúdo Programático}\label{conteuxfado-programuxe1tico}
+
+O curso está organizado em oito seções temáticas, cuja distribuição ao
+longo do semestre é apresentada no cronograma.
+
+\textbf{Seção 1 -- Revisão de probabilidade e estatística.} Variáveis
+aleatórias e distribuições de probabilidade. Esperança e variância
+condicional, Lei dos Grandes Números e Teorema Central do Limite.
+Propriedades de estimadores, erro-padrão, testes de hipóteses, valor-p e
+intervalos de confiança.
+
+\textbf{Seção 2 -- Introdução à inferência causal e experimentos
+aleatórios.} Desenho de pesquisa e identificação. Correlação versus
+causalidade. Modelo de resultados potenciais (Rubin). O problema
+fundamental da inferência causal. As hipóteses de SUTVA e independência
+condicional. Viés de seleção, aleatorização como solução. Ameaças à
+validade interna e externa em estudos experimentais.
+
+\textbf{Seção 3 -- Inferência causal baseada em regressões.} Modelo de
+regressão linear simples e múltipla. Estimador de MQO e suas
+propriedades. Erros-padrão robustos à heterocedasticidade e inferência
+estatística. Viés de variável omitida. Hipóteses necessárias para
+interpretação causal. Hipótese de independência condicional, distinção
+entre controles bons e ruins e problema da multicolinearidade.
+
+\textbf{Seção 4 -- Dados em painel.} Estrutura de dados em painel.
+Modelos em primeiras diferenças, efeitos fixos de entidade e de tempo e
+o modelo de efeitos fixos duplos.Hipóteses de identificação, correlação
+serial dos resíduos e erros-padrão clusterizados.
+
+\textbf{Seção 5 -- Variável dependente limitada.} Modelo de
+probabilidade linear e interpretação dos coeficientes estimados. Modelos
+não lineares probit e logit. Estimação por máxima verossimilhança,
+inferência e medidas de ajuste.
+
+\textbf{Seção 6 -- Variáveis instrumentais.} Condições de relevância e
+exogeneidade dos instrumentos. Mínimos quadrados em dois estágios
+(MQ2E). Identificação e sobreidentificação. Instrumento Bartik.
+
+\textbf{Seção 7 -- Diferenças-em-diferenças.} Estimador DD 2x2. Hipótese
+de tendências paralelas e equivalência com o modelo de efeitos fixos
+duplos. Estimar DD 2xT (\emph{event study}). Os problemas do estimador
+de efeitos fixos duplos sob adoção escalonada. DD com tratamento
+contínuo.
+
+\textbf{Seção 8 -- Regressão descontínua.} Regressão discontínua
+\emph{sharp}. Hipótese de suavidade, identificação do efeito causal
+local e escolha de forma funcional. Regressão discontínua \emph{fuzzy},
+variáveis instrumentais e testes de validação do desenho de pesquisa.
+Efeito tratamento local.
+
+\href{https://www.ibm0288.raphaelgouvea.com/documents/calendario_IBMEC_2026_2.pdf}{\textbf{Clique
+aqui}} \textbf{para calendário acadêmico completo do IBMEC.}
+
+\clearpage
+
+\subsubsection{Cronograma}\label{cronograma}
+
+A seguir é apresentado o planejamento de cada aula do semestre. Este
+planejamento é indicativo e pode ser alterado conforme o progresso da
+turma. Para acessar o material de preparação, consulte o portal do
+estudante ou o site do curso.
+
+\begingroup
+\setlength\LTleft{0\linewidth}
+\setlength\LTright{0\linewidth}\fontsize{8.0pt}{9.0pt}\selectfont
+\begin{longtable*}{@{\extracolsep{\fill}}clll}
+\toprule
+Seção & Data & Descrição & Tópico \\ 
+\midrule\addlinespace[2.5pt]
+{\cellcolor[HTML]{FFFFFF}{1}} & {\cellcolor[HTML]{FFFFFF}{5 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula 1}} & {\cellcolor[HTML]{FFFFFF}{Plano de Ensino + Políticas de Curso}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{7 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula 2}} & {\cellcolor[HTML]{FFFFFF}{Revisão de Probabilidade e Estatística}} \\ 
+{\cellcolor[HTML]{FFFFFF}{2}} & {\cellcolor[HTML]{FFFFFF}{12 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula 3}} & {\cellcolor[HTML]{FFFFFF}{Introdução à Inferência Causal}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{14 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula 4}} & {\cellcolor[HTML]{FFFFFF}{Experimentos Aleatórios}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{19 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 1}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{21 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 1 (cont.)}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{3}} & {\cellcolor[HTML]{FFFFFF}{26 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula 5}} & {\cellcolor[HTML]{FFFFFF}{Inferência causal baseada em regressões}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{28 agosto}} & {\cellcolor[HTML]{FFFFFF}{Aula 6}} & {\cellcolor[HTML]{FFFFFF}{Inferência causal baseada em regressões}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{2 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 2}} & {\cellcolor[HTML]{FFFFFF}{Aula prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{4}} & {\cellcolor[HTML]{FFFFFF}{4 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula 7}} & {\cellcolor[HTML]{FFFFFF}{Dados em painel}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{9 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula 8}} & {\cellcolor[HTML]{FFFFFF}{Dados em painel}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{11 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 3}} & {\cellcolor[HTML]{FFFFFF}{Aula prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{5}} & {\cellcolor[HTML]{FFFFFF}{16 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula 9}} & {\cellcolor[HTML]{FFFFFF}{Variável Depentende Limitada: LPM}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{18 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula 10}} & {\cellcolor[HTML]{FFFFFF}{Variável Depentende Limitada: modelos não lineares}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{23 setembro}} & {\cellcolor[HTML]{FFFFFF}{Revisão}} & {\cellcolor[HTML]{FFFFFF}{Revisão para AP1 + Aula Prática}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{25 setembro}} & {\cellcolor[HTML]{FFFFFF}{Avaliação}} & {\cellcolor[HTML]{FFFFFF}{Avaliação Parcial 1 (AP1)}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{30 setembro}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 4}} & {\cellcolor[HTML]{FFFFFF}{Aula prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{2 outubro}} & {\cellcolor[HTML]{FFFFFF}{Apresentações}} & {\cellcolor[HTML]{FFFFFF}{Avaliação Complementar (AC)}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{7 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 11}} & {\cellcolor[HTML]{FFFFFF}{AULA CANCELADA - REPOSIÇÃO A DEFINIR}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{9 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 12}} & {\cellcolor[HTML]{FFFFFF}{Palestra Mostra Científica}} \\ 
+{\cellcolor[HTML]{FFFFFF}{6}} & {\cellcolor[HTML]{FFFFFF}{14 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 13}} & {\cellcolor[HTML]{FFFFFF}{Variável Instrumental: VI e MQ2E}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{16 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 14}} & {\cellcolor[HTML]{FFFFFF}{Variável Instrumental: LATE/Shift-share}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{21 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 15}} & {\cellcolor[HTML]{FFFFFF}{Variável Instrumental: Bartik}} \\ 
+{\cellcolor[HTML]{FFFFFF}{7}} & {\cellcolor[HTML]{FFFFFF}{23 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 16}} & {\cellcolor[HTML]{FFFFFF}{Diferenças-em-diferenças}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{28 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 17}} & {\cellcolor[HTML]{FFFFFF}{Diferenças-em-diferenças}} \\ 
+{\cellcolor[HTML]{FFFFFF}{8}} & {\cellcolor[HTML]{FFFFFF}{30 outubro}} & {\cellcolor[HTML]{FFFFFF}{Aula 18}} & {\cellcolor[HTML]{FFFFFF}{Regressão Descontínua: sharp}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{4 novembro}} & {\cellcolor[HTML]{FFFFFF}{Aula 19}} & {\cellcolor[HTML]{FFFFFF}{Regressão Descontínua: fuzzy}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{6 novembro}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 5}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{9 novembro}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 6}} & {\cellcolor[HTML]{FFFFFF}{Reposição Aula Cancela: Aula Prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{9 novembro}} & {\cellcolor[HTML]{FFFFFF}{Aula Prática 7}} & {\cellcolor[HTML]{FFFFFF}{Reposição Aula Cancela: Aula Prática em R}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{11 novembro}} & {\cellcolor[HTML]{FFFFFF}{Apresentações}} & {\cellcolor[HTML]{FFFFFF}{Avaliação Complementar (AC)}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{13 novembro}} & {\cellcolor[HTML]{FFFFFF}{Revisão}} & {\cellcolor[HTML]{FFFFFF}{Revisão de conteúdo para AP2}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{18 novembro}} & {\cellcolor[HTML]{FFFFFF}{Avaliação}} & {\cellcolor[HTML]{FFFFFF}{Avaliação Parcial 2 (AP2)}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{20 novembro}} & {\cellcolor[HTML]{FFFFFF}{Feriado}} & {\cellcolor[HTML]{FFFFFF}{Dia da Consciência Negra}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{23 novembro}} & {\cellcolor[HTML]{FFFFFF}{Projeto Final}} & {\cellcolor[HTML]{FFFFFF}{Entrega Projeto Final}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{25 novembro}} & {\cellcolor[HTML]{FFFFFF}{Projeto Final}} & {\cellcolor[HTML]{FFFFFF}{Apresentação do Projeto Final}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{27 novembro}} & {\cellcolor[HTML]{FFFFFF}{Projeto Final}} & {\cellcolor[HTML]{FFFFFF}{Apresentação do Projeto Final}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{2 dezembro}} & {\cellcolor[HTML]{FFFFFF}{Avaliação}} & {\cellcolor[HTML]{FFFFFF}{Avaliação Substitutiva (AS)}} \\ 
+{\cellcolor[HTML]{FFFFFF}{}} & {\cellcolor[HTML]{FFFFFF}{4 dezembro}} & {\cellcolor[HTML]{FFFFFF}{FIM}} & {\cellcolor[HTML]{FFFFFF}{Fim do Semestre Letivo}} \\ 
+\bottomrule
+\end{longtable*}
+\endgroup
+
+
+
+
+\end{document}

@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Prof.&nbsp;Raphael Gouvea">
+
+<title>Revisão de Probabilidade e Estatística – IBM3314 - Economia Internacional</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-acc853a26f5b81a6a56a36083f4f087c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<meta property="og:title" content="Revisão de Probabilidade e Estatística – IBM3314 - Economia Internacional">
+<meta property="og:description" content="IBM0288 - 2026.2">
+<meta property="og:image" content="images/lec-2/bluesky_casanova_LLM.png">
+<meta property="og:site_name" content="IBM3314 - Economia Internacional">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Pular para o conteúdo principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de ferramentas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Caminho"><ol class="breadcrumb"><li class="breadcrumb-item">Revisão de Probabilidade e Estatística</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Procurar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+  <div id="quarto-announcement" data-announcement-id="ec6f7f182f6581202529c457bae63f0b" class="alert alert-primary hidden"><i class="bi bi-info-square-fill quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p><strong>Aviso</strong> - O uso de celulares, computadores ou outros dispositivos eletrônicos não é permitido durante as aulas expositivas!</p>
+</div></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-center sidebar-header">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../images/ibm0288_hex.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../images/ibm0288_hex.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Procurar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Cronograma</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../plano_ensino.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Plano de Ensino</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../content.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conteúdo</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Nesta página</h2>
+   
+  <ul>
+  <li><a href="#para-reflexão" id="toc-para-reflexão" class="nav-link active" data-scroll-target="#para-reflexão">Para reflexão</a></li>
+  <li><a href="#revisão-de-probabilidade" id="toc-revisão-de-probabilidade" class="nav-link" data-scroll-target="#revisão-de-probabilidade">Revisão de Probabilidade</a>
+  <ul class="collapse">
+  <li><a href="#variáveis-aleatórias-e-distribuições-de-probabilidade" id="toc-variáveis-aleatórias-e-distribuições-de-probabilidade" class="nav-link" data-scroll-target="#variáveis-aleatórias-e-distribuições-de-probabilidade">Variáveis Aleatórias e Distribuições de Probabilidade</a></li>
+  <li><a href="#distribuição-de-probabilidade-de-uma-va-discreta" id="toc-distribuição-de-probabilidade-de-uma-va-discreta" class="nav-link" data-scroll-target="#distribuição-de-probabilidade-de-uma-va-discreta">Distribuição de Probabilidade de uma VA Discreta</a></li>
+  <li><a href="#distribuição-acumulada" id="toc-distribuição-acumulada" class="nav-link" data-scroll-target="#distribuição-acumulada">Distribuição Acumulada</a></li>
+  <li><a href="#distribuições-conjuntas" id="toc-distribuições-conjuntas" class="nav-link" data-scroll-target="#distribuições-conjuntas">Distribuições Conjuntas</a></li>
+  <li><a href="#distribuições-marginais" id="toc-distribuições-marginais" class="nav-link" data-scroll-target="#distribuições-marginais">Distribuições Marginais</a></li>
+  <li><a href="#distribuições-condicionais" id="toc-distribuições-condicionais" class="nav-link" data-scroll-target="#distribuições-condicionais">Distribuições Condicionais</a></li>
+  <li><a href="#independência-estatística" id="toc-independência-estatística" class="nav-link" data-scroll-target="#independência-estatística">Independência Estatística</a></li>
+  <li><a href="#esperança-matemática-média" id="toc-esperança-matemática-média" class="nav-link" data-scroll-target="#esperança-matemática-média">Esperança Matemática (Média)</a></li>
+  <li><a href="#variância-e-desvio-padrão" id="toc-variância-e-desvio-padrão" class="nav-link" data-scroll-target="#variância-e-desvio-padrão">Variância e Desvio Padrão</a></li>
+  <li><a href="#covariância" id="toc-covariância" class="nav-link" data-scroll-target="#covariância">Covariância</a></li>
+  <li><a href="#correlação" id="toc-correlação" class="nav-link" data-scroll-target="#correlação">Correlação</a></li>
+  <li><a href="#esperança-condicional" id="toc-esperança-condicional" class="nav-link" data-scroll-target="#esperança-condicional">Esperança Condicional</a></li>
+  <li><a href="#lei-das-expectativas-iteradas" id="toc-lei-das-expectativas-iteradas" class="nav-link" data-scroll-target="#lei-das-expectativas-iteradas">Lei das Expectativas Iteradas</a></li>
+  <li><a href="#variância-condicional" id="toc-variância-condicional" class="nav-link" data-scroll-target="#variância-condicional">Variância Condicional</a></li>
+  <li><a href="#a-distribuição-normal" id="toc-a-distribuição-normal" class="nav-link" data-scroll-target="#a-distribuição-normal">A Distribuição Normal</a></li>
+  <li><a href="#a-distribuição-normal-1" id="toc-a-distribuição-normal-1" class="nav-link" data-scroll-target="#a-distribuição-normal-1">A Distribuição Normal</a></li>
+  <li><a href="#lei-dos-grandes-números" id="toc-lei-dos-grandes-números" class="nav-link" data-scroll-target="#lei-dos-grandes-números">Lei dos Grandes Números</a></li>
+  <li><a href="#simulação-da-lln" id="toc-simulação-da-lln" class="nav-link" data-scroll-target="#simulação-da-lln">Simulação da LLN</a></li>
+  <li><a href="#teorema-do-central-do-limite" id="toc-teorema-do-central-do-limite" class="nav-link" data-scroll-target="#teorema-do-central-do-limite">Teorema do Central do Limite</a></li>
+  <li><a href="#simulação-do-clt" id="toc-simulação-do-clt" class="nav-link" data-scroll-target="#simulação-do-clt">Simulação do CLT</a></li>
+  </ul></li>
+  <li><a href="#revisão-de-estatística" id="toc-revisão-de-estatística" class="nav-link" data-scroll-target="#revisão-de-estatística">Revisão de Estatística</a>
+  <ul class="collapse">
+  <li><a href="#amostragem-e-a-média-amostral" id="toc-amostragem-e-a-média-amostral" class="nav-link" data-scroll-target="#amostragem-e-a-média-amostral">Amostragem e a Média Amostral</a></li>
+  <li><a href="#propriedades-do-estimador-de-média" id="toc-propriedades-do-estimador-de-média" class="nav-link" data-scroll-target="#propriedades-do-estimador-de-média">Propriedades do Estimador de Média</a></li>
+  <li><a href="#estimador-da-variância" id="toc-estimador-da-variância" class="nav-link" data-scroll-target="#estimador-da-variância">Estimador da Variância</a></li>
+  <li><a href="#erro-padrão-do-estimador" id="toc-erro-padrão-do-estimador" class="nav-link" data-scroll-target="#erro-padrão-do-estimador">Erro Padrão do Estimador</a></li>
+  <li><a href="#testes-de-hipóteses" id="toc-testes-de-hipóteses" class="nav-link" data-scroll-target="#testes-de-hipóteses">Testes de Hipóteses</a></li>
+  <li><a href="#estatística-de-teste-t" id="toc-estatística-de-teste-t" class="nav-link" data-scroll-target="#estatística-de-teste-t">Estatística de Teste t</a></li>
+  <li><a href="#valor-p-p-value" id="toc-valor-p-p-value" class="nav-link" data-scroll-target="#valor-p-p-value">Valor-p (p-value)</a></li>
+  <li><a href="#nível-de-significância-e-decisão" id="toc-nível-de-significância-e-decisão" class="nav-link" data-scroll-target="#nível-de-significância-e-decisão">Nível de Significância e Decisão</a></li>
+  <li><a href="#visualização-valor-psignificância" id="toc-visualização-valor-psignificância" class="nav-link" data-scroll-target="#visualização-valor-psignificância">Visualização valor-p/significância</a></li>
+  <li><a href="#intervalos-de-confiança-ic" id="toc-intervalos-de-confiança-ic" class="nav-link" data-scroll-target="#intervalos-de-confiança-ic">Intervalos de Confiança (IC)</a></li>
+  <li><a href="#outras-distribuições" id="toc-outras-distribuições" class="nav-link" data-scroll-target="#outras-distribuições">Outras distribuições</a></li>
+  <li><a href="#outras-distribuições-cont." id="toc-outras-distribuições-cont." class="nav-link" data-scroll-target="#outras-distribuições-cont.">Outras distribuições (cont.)</a></li>
+  </ul></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Outros formatos</h2><ul><li><a href="lec-2.html"><i class="bi bi-file-slides"></i>RevealJS</a></li><li><a href="lec-2.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Revisão de Probabilidade e Estatística</h1>
+<p class="subtitle lead">IBM0288 - 2026.2</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor</div>
+    <div class="quarto-title-meta-contents">
+             <p>Prof.&nbsp;Raphael Gouvea </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="para-reflexão" class="level2">
+<h2 class="anchored" data-anchor-id="para-reflexão">Para reflexão</h2>
+<p><img src="images/lec-2/bluesky_casanova_LLM.png" class="img-fluid"></p>
+</section>
+<section id="revisão-de-probabilidade" class="level1">
+<h1>Revisão de Probabilidade</h1>
+<section id="variáveis-aleatórias-e-distribuições-de-probabilidade" class="level2">
+<h2 class="anchored" data-anchor-id="variáveis-aleatórias-e-distribuições-de-probabilidade">Variáveis Aleatórias e Distribuições de Probabilidade</h2>
+<ul>
+<li>Uma variável aleatória (VA) é uma quantificação numérica de um resultado de um experimento aleatório.</li>
+<li>Existem dois tipos principais de variáveis aleatórias:
+<ul>
+<li><strong>Variável Aleatória Discreta:</strong> Pode assumir um número finito ou contável de valores.</li>
+<li><strong>Variável Aleatória Contínua:</strong> Pode assumir qualquer valor em um intervalo específico.</li>
+</ul></li>
+</ul>
+</section>
+<section id="distribuição-de-probabilidade-de-uma-va-discreta" class="level2">
+<h2 class="anchored" data-anchor-id="distribuição-de-probabilidade-de-uma-va-discreta">Distribuição de Probabilidade de uma VA Discreta</h2>
+<p>A distribuição de probabilidade de uma VA discreta é uma lista de todos os valores possíveis da VA e as probabilidades associadas a cada valor.</p>
+<ul>
+<li>Função de Probabilidade:
+<ul>
+<li><span class="math inline">\(P(Y = y_i)\)</span> para cada valor <span class="math inline">\(y_i\)</span>.</li>
+<li>A soma de todas as probabilidades deve ser igual a 1.</li>
+</ul></li>
+</ul>
+</section>
+<section id="distribuição-acumulada" class="level2">
+<h2 class="anchored" data-anchor-id="distribuição-acumulada">Distribuição Acumulada</h2>
+<p>A Função de Distribuição Acumulada (FDA) para qualquer VA é a probabilidade de que a VA seja menor ou igual a um determinado valor:</p>
+<ul>
+<li><span class="math inline">\(F(y) = P(Y \le y)\)</span>.</li>
+<li>Para VA discreta: <span class="math inline">\(F(y) = \sum P(Y = y_i)\)</span> para <span class="math inline">\(y_i \le y\)</span>.</li>
+<li>Para VA contínua: <span class="math inline">\(F(y) = \int_{-\infty}^{y} f(t) dt\)</span>.</li>
+</ul>
+</section>
+<section id="distribuições-conjuntas" class="level2">
+<h2 class="anchored" data-anchor-id="distribuições-conjuntas">Distribuições Conjuntas</h2>
+<p>Distribuição de Probabilidade Conjunta: Descreve a probabilidade de duas ou mais VAs ocorrerem simultaneamente.</p>
+<ul>
+<li><p><span class="math inline">\(P(X=x, Y=y)\)</span> para discretas.</p></li>
+<li><p><span class="math inline">\(f(x,y)\)</span> para contínuas.</p></li>
+</ul>
+</section>
+<section id="distribuições-marginais" class="level2">
+<h2 class="anchored" data-anchor-id="distribuições-marginais">Distribuições Marginais</h2>
+<p>Distribuição de Probabilidade Marginal: A distribuição de probabilidade de uma única VA, obtida a partir da distribuição conjunta.</p>
+<ul>
+<li><p>Para discretas: <span class="math inline">\(P(Y=y) = \sum_x P(X=x, Y=y)\)</span> para todos os <span class="math inline">\(x\)</span>.</p></li>
+<li><p>Para contínuas: <span class="math inline">\(f(y) = \int_{-\infty}^{\infty} f(x,y) dx\)</span>.</p></li>
+</ul>
+</section>
+<section id="distribuições-condicionais" class="level2">
+<h2 class="anchored" data-anchor-id="distribuições-condicionais">Distribuições Condicionais</h2>
+<p>A distribuição de probabilidade condicional de <span class="math inline">\(Y\)</span> dado <span class="math inline">\(X=x\)</span> é a distribuição de <span class="math inline">\(Y\)</span> para uma dada observação de <span class="math inline">\(X\)</span>:</p>
+<ul>
+<li><p><span class="math inline">\(P(Y=y | X=x) = P(X=x, Y=y) / P(X=x)\)</span>.</p></li>
+<li><p><span class="math inline">\(f(y|x) = f(x,y) / f(x)\)</span>.</p></li>
+</ul>
+</section>
+<section id="independência-estatística" class="level2">
+<h2 class="anchored" data-anchor-id="independência-estatística">Independência Estatística</h2>
+<p><span class="math inline">\(X\)</span> e <span class="math inline">\(Y\)</span> são independentes se a distribuição condicional de <span class="math inline">\(Y\)</span> dado <span class="math inline">\(X\)</span> é igual à distribuição marginal de <span class="math inline">\(Y\)</span>: <span class="math inline">\(P(Y=y | X=x) = P(Y=y)\)</span>.</p>
+<p>Uma condição equivalente é que a distribuição conjunta seja o produto das distribuições marginais.</p>
+<ul>
+<li><span class="math inline">\(P(X=x, Y=y) = P(X=x) P(Y=y)\)</span>.</li>
+</ul>
+<p>. . .</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Se <span class="math inline">\(X\)</span> e <span class="math inline">\(Y\)</span> são independentes, saber o valor de <span class="math inline">\(X\)</span> não fornece informação sobre <span class="math inline">\(Y\)</span>!</p>
+</div>
+</div>
+</section>
+<section id="esperança-matemática-média" class="level2">
+<h2 class="anchored" data-anchor-id="esperança-matemática-média">Esperança Matemática (Média)</h2>
+<p>A esperança matemática ou valor esperado de uma VA é sua média ou valor central.</p>
+<ul>
+<li><p>Para VA discreta: <span class="math inline">\(E(Y) = \sum y_i P(Y=y_i)\)</span>.</p></li>
+<li><p>Para VA contínua: <span class="math inline">\(E(Y) = \int y f(y) dy\)</span>.</p></li>
+<li><p>Representa o valor médio de <span class="math inline">\(Y\)</span> em um grande número de experimentos ou ocorrências repetidas.</p></li>
+</ul>
+<!-- ## Propriedades da Esperança Matemática -->
+<!-- -   Linearidade da esperança: -->
+<!--     -   $E(a + bY) = a + b E(Y)$. -->
+<!--     -   $E(X + Y) = E(X) + E(Y)$. -->
+<!-- -   Estas propriedades são úteis para simplificar cálculos e derivações. -->
+</section>
+<section id="variância-e-desvio-padrão" class="level2">
+<h2 class="anchored" data-anchor-id="variância-e-desvio-padrão">Variância e Desvio Padrão</h2>
+<p>A variância mede a dispersão ou o espalhamento da distribuição de <span class="math inline">\(Y\)</span> em torno de sua média.</p>
+<ul>
+<li><p><span class="math inline">\(Var(Y) = E[(Y - E(Y))^2]\)</span>.</p></li>
+<li><p><span class="math inline">\(Var(Y) = E(Y^2) - [E(Y)]^2\)</span>.</p></li>
+</ul>
+<p>. . .</p>
+<p>O desvio padrão <span class="math inline">\(\sigma_Y\)</span> é a raiz quadrada da variância.</p>
+<p>. . .</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>O desvio padrão tem a mesma unidade de medida da VA original!</p>
+</div>
+</div>
+</section>
+<section id="covariância" class="level2">
+<h2 class="anchored" data-anchor-id="covariância">Covariância</h2>
+<p>A covariância mede o grau de associação linear entre duas VAs.</p>
+<ul>
+<li><p><span class="math inline">\(Cov(X,Y) = E[(X - E(X))(Y - E(Y))]\)</span>.</p></li>
+<li><p><span class="math inline">\(Cov(X,Y) = E(XY) - E(X)E(Y)\)</span>.</p></li>
+</ul>
+<p>. . .</p>
+<div class="r-stack">
+<div class="fragment fade-in-then-out">
+<p>Qual a interpretação se <span class="math inline">\(Cov(X,Y) &gt; 0\)</span>?</p>
+</div>
+<div class="fragment fade-in-then-out">
+<p>E se <span class="math inline">\(Cov(X,Y) &lt; 0\)</span>?</p>
+</div>
+<div class="fragment fade-in">
+<p>E se <span class="math inline">\(Cov(X,Y) = 0\)</span>?</p>
+</div>
+</div>
+<p>. . .</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Se <span class="math inline">\(X\)</span> e <span class="math inline">\(Y\)</span> são independentes, <span class="math inline">\(Cov(X,Y) = 0\)</span>!</p>
+</div>
+</div>
+</section>
+<section id="correlação" class="level2">
+<h2 class="anchored" data-anchor-id="correlação">Correlação</h2>
+<ul>
+<li>O coeficiente de correlação <span class="math inline">\(\rho_{XY}\)</span> normaliza a covariância, tornando-a uma medida sem unidade.</li>
+<li><span class="math inline">\(\rho_{XY} = \frac{Cov(X,Y)}{\sigma_X \sigma_Y}\)</span>.</li>
+<li>Os valores variam de -1 a +1.
+<ul>
+<li>+1 indica uma relação linear positiva perfeita.</li>
+<li>-1 indica uma relação linear negativa perfeita.</li>
+<li>0 indica ausência de relação linear.</li>
+</ul></li>
+</ul>
+</section>
+<section id="esperança-condicional" class="level2">
+<h2 class="anchored" data-anchor-id="esperança-condicional">Esperança Condicional</h2>
+<p>A esperança condicional é a média de <span class="math inline">\(Y\)</span> quando <span class="math inline">\(X\)</span> assume um valor específico <span class="math inline">\(x\)</span>.</p>
+<ul>
+<li><p>Para discretas: <span class="math inline">\(E(Y|X=x) = \sum y P(Y=y|X=x)\)</span>.</p></li>
+<li><p>Para contínuas: <span class="math inline">\(E(Y|X=x) = \int y f(y|x) dy\)</span>.</p></li>
+<li><p>A esperança condicional é uma função de <span class="math inline">\(X\)</span>.</p></li>
+</ul>
+<p>. . .</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A experança condicional é um conceito chave para a análise de regressão.</p>
+</div>
+</div>
+</section>
+<section id="lei-das-expectativas-iteradas" class="level2">
+<h2 class="anchored" data-anchor-id="lei-das-expectativas-iteradas">Lei das Expectativas Iteradas</h2>
+<p>A Lei das Expectativas Iteradas afirma que a esperança incondicional de <span class="math inline">\(Y\)</span> é a esperança da esperança condicional de <span class="math inline">\(Y\)</span> dado <span class="math inline">\(X\)</span>.</p>
+<ul>
+<li><span class="math inline">\(E(Y) = E[E(Y|X)]\)</span>.</li>
+</ul>
+<p>. . .</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Isso significa que a média geral de <span class="math inline">\(Y\)</span> pode ser calculada como uma média ponderada das médias condicionais de <span class="math inline">\(Y\)</span> para cada valor de <span class="math inline">\(X\)</span>.</p>
+</div>
+</div>
+</section>
+<section id="variância-condicional" class="level2">
+<h2 class="anchored" data-anchor-id="variância-condicional">Variância Condicional</h2>
+<p>A variância condicional é a variância de <span class="math inline">\(Y\)</span> quando <span class="math inline">\(X\)</span> assume um valor específico <span class="math inline">\(x\)</span>.</p>
+<ul>
+<li><p><span class="math inline">\(Var(Y|X=x) = E[(Y - E(Y|X=x))^2 | X=x]\)</span>.</p></li>
+<li><p>É uma medida da dispersão de <span class="math inline">\(Y\)</span> em torno de sua média condicional.</p></li>
+</ul>
+<p>. . .</p>
+<p>Relembrando: Qual a relação deste conceito com o termo homocedásticidade?</p>
+</section>
+<section id="a-distribuição-normal" class="level2">
+<h2 class="anchored" data-anchor-id="a-distribuição-normal">A Distribuição Normal</h2>
+<ul>
+<li><p>A distribuição normal é caracterizada por dois parâmetros:</p>
+<ul>
+<li><span class="math inline">\(\mu\)</span> (média)</li>
+<li><span class="math inline">\(\sigma^2\)</span> (variância)</li>
+</ul></li>
+<li><p>Representada como <span class="math inline">\(N(\mu, \sigma^2)\)</span>.</p></li>
+<li><p>A distribuição normal padrão é um caso especial da distribuição normal com <span class="math inline">\(\mu=0\)</span> e <span class="math inline">\(\sigma^2=1\)</span>.</p></li>
+<li><p>Qualquer VA normal <span class="math inline">\(Y\)</span> pode ser padronizada para <span class="math inline">\(Z\)</span> usando a transformação: <span class="math inline">\(Z = \frac{Y - \mu}{\sigma}\)</span>.</p></li>
+</ul>
+</section>
+<section id="a-distribuição-normal-1" class="level2">
+<h2 class="anchored" data-anchor-id="a-distribuição-normal-1">A Distribuição Normal</h2>
+<p><img src="images/lec-2/fig2_6.png" class="img-fluid"></p>
+</section>
+<section id="lei-dos-grandes-números" class="level2">
+<h2 class="anchored" data-anchor-id="lei-dos-grandes-números">Lei dos Grandes Números</h2>
+<ul>
+<li>A Lei dos Grandes Números (LLN) estabelece que a média amostral (<span class="math inline">\(\bar{Y}\)</span>) de uma sequência de VAs independentes e identicamente distribuídas (i.i.d.) converge em probabilidade para a média populacional (<span class="math inline">\(\mu_Y\)</span>) à medida que o tamanho da amostra (<span class="math inline">\(n\)</span>) aumenta.</li>
+<li>Formalmente: <span class="math inline">\(\bar{Y}\)</span> <span class="math inline">\(\xrightarrow{p}\)</span> <span class="math inline">\(\mu_Y\)</span>.</li>
+<li>A LLN garante que a média amostral é um estimador consistente da média populacional.</li>
+</ul>
+</section>
+<section id="simulação-da-lln" class="level2">
+<h2 class="anchored" data-anchor-id="simulação-da-lln">Simulação da LLN</h2>
+<div class="cell">
+<details class="code-fold">
+<summary>Veja o código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Utilizar conjunto de pacotes tidyverse</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
+</div>
+<details class="code-fold">
+<summary>Veja o código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Parâmetros para Simulação</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">123</span>) <span class="co"># Para reprodutibilidade dos resultados</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>prob_sucesso <span class="ot">&lt;-</span> <span class="fl">0.7</span> <span class="co"># A "verdadeira" média populacional (p) para uma distribuição Bernoulli</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>max_amostra <span class="ot">&lt;-</span> <span class="dv">5000</span> <span class="co"># Tamanho máximo da amostra para simular</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Criar uma base de dados para receber os dados simulados</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Usar função 'map' (do pacote purrr) para aplicar funções a cada linha</span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>sim_data <span class="ot">&lt;-</span> <span class="fu">tibble</span>(<span class="at">n =</span> <span class="dv">1</span><span class="sc">:</span>max_amostra) <span class="sc">%&gt;%</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Gerar 'n' observações de uma Bernoulli para cada 'n'</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">amostras =</span> <span class="fu">map</span>(n, <span class="sc">~</span><span class="fu">rbinom</span>(.x, <span class="at">size =</span> <span class="dv">1</span>, <span class="at">prob =</span> prob_sucesso)),</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Calcular a média de cada amostra gerada</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_sample =</span> <span class="fu">map_dbl</span>(amostras, mean)</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a><span class="co"># --- Visualização dos Resultados com 'ggplot2' ---</span></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(sim_data, <span class="fu">aes</span>(<span class="at">x =</span> n, <span class="at">y =</span> mean_sample)) <span class="sc">+</span></span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Linha que representa a evolução da média amostral</span></span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="fu">aes</span>(<span class="at">color =</span> <span class="st">"Média Amostral"</span>), <span class="at">linewidth =</span> <span class="fl">0.8</span>) <span class="sc">+</span></span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Linha horizontal para a verdadeira média populacional</span></span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="fu">aes</span>(<span class="at">yintercept =</span> prob_sucesso, <span class="at">color =</span> <span class="st">"Média Populacional"</span>),</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>             <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Configurações de cores e legendas para as linhas</span></span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>    <span class="at">name =</span> <span class="cn">NULL</span>, <span class="co"># Remove o título da legenda</span></span>
+<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Média Amostral"</span> <span class="ot">=</span> <span class="st">"darkblue"</span>, <span class="st">"Média Populacional"</span> <span class="ot">=</span> <span class="st">"red"</span>),</span>
+<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>    <span class="at">labels =</span> <span class="fu">c</span>(</span>
+<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Média Amostral"</span> <span class="ot">=</span> <span class="st">"Média Amostral"</span>,</span>
+<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Média Populacional"</span> <span class="ot">=</span> <span class="fu">paste</span>(<span class="st">"Média Populacional (p ="</span>, prob_sucesso, <span class="st">")"</span>)</span>
+<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Títulos e rótulos dos eixos</span></span>
+<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Demonstração da Lei dos Grandes Números"</span>,</span>
+<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Tamanho da Amostra (n)"</span>,</span>
+<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Média Amostral"</span></span>
+<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Limita o eixo Y para a escala de 0 a 1 (adequado para Bernoulli)</span></span>
+<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ylim</span>(<span class="dv">0</span>, <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Tema visual minimalista para o gráfico</span></span>
+<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Ajustes finos no tema (título centralizado, posição da legenda)</span></span>
+<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(</span>
+<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>    <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">face =</span> <span class="st">"bold"</span>),</span>
+<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a>    <span class="at">legend.position =</span> <span class="st">"topright"</span></span>
+<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="lec-2_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="teorema-do-central-do-limite" class="level2">
+<h2 class="anchored" data-anchor-id="teorema-do-central-do-limite">Teorema do Central do Limite</h2>
+<p>O Teorema Central do Limite (CLT) afirma que, sob certas condições (principalmente variância finita), a distribuição da média amostral (<span class="math inline">\(\bar{Y}\)</span>) se aproxima de uma distribuição normal à medida que o tamanho da amostra (<span class="math inline">\(n\)</span>) se torna grande.</p>
+<ul>
+<li>Formalmente: <span class="math inline">\(Z \xrightarrow{d} N(0,1)\)</span>.</li>
+</ul>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>O TLC é crucial porque permite a inferência estatística para grandes amostras mesmo que a população original não seja normalmente distribuída.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="simulação-do-clt" class="level2">
+<h2 class="anchored" data-anchor-id="simulação-do-clt">Simulação do CLT</h2>
+<div class="cell">
+<details class="code-fold">
+<summary>Veja o código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Parâmetros para Simulação</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>reps <span class="ot">&lt;-</span> <span class="dv">10000</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>sample_sizes <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">5</span>, <span class="dv">25</span>, <span class="dv">100</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">123</span>)</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Criar a estrutura de dados simulados</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>df_sim <span class="ot">&lt;-</span> <span class="fu">crossing</span>(</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">rep =</span> <span class="dv">1</span><span class="sc">:</span>reps, </span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">n =</span> sample_sizes</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Para cada combinação, geramos a média de n sorteios de Bernoulli(0.5)</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Usamos rowwise() ou agrupamos por rep e n</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(rep, n) <span class="sc">%&gt;%</span> </span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">sample_mean =</span> <span class="fu">mean</span>(<span class="fu">rbinom</span>(n, <span class="dv">1</span>, <span class="fl">0.5</span>))</span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>() <span class="sc">%&gt;%</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Calculamos a estatística padronizada</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">std_sample_mean =</span> <span class="fu">sqrt</span>(n) <span class="sc">*</span> (sample_mean <span class="sc">-</span> <span class="fl">0.5</span>) <span class="sc">/</span> <span class="fl">0.5</span>,</span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">n_label =</span> <span class="fu">str_glue</span>(<span class="st">"n = {n}"</span>) <span class="co"># Cria labels melhores para o gráfico</span></span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span> </span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Garantir que a ordem dos painéis siga a ordem numérica de n</span></span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">n_label =</span> <span class="fu">fct_reorder</span>(n_label, n))</span>
+<span id="cb4-27"><a href="#cb4-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-28"><a href="#cb4-28" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Criar o gráfico</span></span>
+<span id="cb4-29"><a href="#cb4-29" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(df_sim, <span class="fu">aes</span>(<span class="at">x =</span> std_sample_mean)) <span class="sc">+</span></span>
+<span id="cb4-30"><a href="#cb4-30" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_histogram</span>(<span class="fu">aes</span>(<span class="at">y =</span> <span class="fu">after_stat</span>(density)), </span>
+<span id="cb4-31"><a href="#cb4-31" aria-hidden="true" tabindex="-1"></a>                 <span class="at">bins =</span> <span class="dv">40</span>, </span>
+<span id="cb4-32"><a href="#cb4-32" aria-hidden="true" tabindex="-1"></a>                 <span class="at">fill =</span> <span class="st">"steelblue"</span>, </span>
+<span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>                 <span class="at">color =</span> <span class="st">"white"</span>) <span class="sc">+</span></span>
+<span id="cb4-34"><a href="#cb4-34" aria-hidden="true" tabindex="-1"></a>  <span class="fu">stat_function</span>(<span class="at">fun =</span> dnorm, </span>
+<span id="cb4-35"><a href="#cb4-35" aria-hidden="true" tabindex="-1"></a>                <span class="at">color =</span> <span class="st">"darkred"</span>, </span>
+<span id="cb4-36"><a href="#cb4-36" aria-hidden="true" tabindex="-1"></a>                <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb4-37"><a href="#cb4-37" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span> n_label, <span class="at">scales =</span> <span class="st">"fixed"</span>) <span class="sc">+</span></span>
+<span id="cb4-38"><a href="#cb4-38" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">xlim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="dv">3</span>), <span class="at">ylim =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.8</span>)) <span class="sc">+</span></span>
+<span id="cb4-39"><a href="#cb4-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb4-40"><a href="#cb4-40" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Teorema Central do Limite"</span>,</span>
+<span id="cb4-41"><a href="#cb4-41" aria-hidden="true" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">"Aproximação da Bernoulli(0.5) para a Normal Padrão"</span>,</span>
+<span id="cb4-42"><a href="#cb4-42" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Estatística de Teste Padronizada"</span>,</span>
+<span id="cb4-43"><a href="#cb4-43" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Densidade"</span></span>
+<span id="cb4-44"><a href="#cb4-44" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb4-45"><a href="#cb4-45" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="lec-2_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="revisão-de-estatística" class="level1">
+<h1>Revisão de Estatística</h1>
+<section id="amostragem-e-a-média-amostral" class="level2">
+<h2 class="anchored" data-anchor-id="amostragem-e-a-média-amostral">Amostragem e a Média Amostral</h2>
+<ul>
+<li><p>Uma amostra aleatória simples consiste em <span class="math inline">\(n\)</span> observações <span class="math inline">\(Y_1, Y_2, \dots, Y_n\)</span> independentes e identicamente distribuídas (<em>i.i.d.</em>) da população.</p></li>
+<li><p>A média amostral é um <strong>estimador</strong> da média populacional <span class="math inline">\(\mu_Y\)</span>: <span class="math inline">\(\bar{Y} = \frac{1}{n} \sum_{i=1}^{n} Y_i\)</span></p></li>
+</ul>
+<p>. . .</p>
+<div class="r-stack">
+<div class="fragment fade-in-then-out">
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Um <strong>estimador</strong> é uma função de uma amostra de dados selecionados aleatoriamente. Uma <strong>estimativa</strong> é o valor número do estimador para uma amostra específica.</p>
+</div>
+</div>
+</div>
+<div class="fragment fade-in-then-out">
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Um <strong>estimador</strong> é uma variável aleatória! Uma <strong>estimativa</strong> é um número não aleatório!</p>
+</div>
+</div>
+</div>
+<div class="fragment fade-in-then-out">
+<p>A média amostral é o único estimador possível da média populacional?</p>
+</div>
+<div class="fragment fade-in-then-out">
+<p>Quais outros estimadores para média populacional vocês conseguem pensar?</p>
+</div>
+<div class="fragment fade-in-then-out">
+<p>Se existem vários estimadores para o mesmo parâmetro, como escolher entre eles?</p>
+</div>
+</div>
+</section>
+<section id="propriedades-do-estimador-de-média" class="level2 smaller">
+<h2 class="smaller anchored" data-anchor-id="propriedades-do-estimador-de-média">Propriedades do Estimador de Média</h2>
+<ul>
+<li><strong>Não-viesado (Unbiased):</strong> <span class="math inline">\(E(\bar{Y}) = \mu_Y\)</span>.
+<ul>
+<li>Em média, o estimador acerta o verdadeiro valor do parâmetro populacional.</li>
+</ul></li>
+<li><strong>Consistente (Consistent):</strong> <span class="math inline">\(\bar{Y}\)</span> <span class="math inline">\(\xrightarrow{p}\)</span> <span class="math inline">\(\mu_Y\)</span>.
+<ul>
+<li>À medida que o tamanho da amostra aumenta, o estimador converge para o verdadeiro valor do parâmetro.</li>
+</ul></li>
+</ul>
+<p>. . .</p>
+<div class="fragment fade-in">
+<p>Qual dos conceitos vistos anteriormente garante que o estimador da média é consistente?</p>
+</div>
+<div class="fragment fade-in">
+<p>R: Lei dos Grandes Números!</p>
+</div>
+<p>. . .</p>
+<ul>
+<li><strong>Variância:</strong> <span class="math inline">\(Var(\bar{Y}) = \sigma_Y^2 / n\)</span>.
+<ul>
+<li>A variância da média amostral diminui com o aumento do tamanho da amostra.</li>
+</ul></li>
+</ul>
+</section>
+<section id="estimador-da-variância" class="level2">
+<h2 class="anchored" data-anchor-id="estimador-da-variância">Estimador da Variância</h2>
+<ul>
+<li>A variância amostral (<span class="math inline">\(s_Y^2\)</span>) é um estimador da variância populacional (<span class="math inline">\(\sigma_Y^2\)</span>).
+<ul>
+<li><span class="math inline">\(s_Y^2 = \frac{1}{n-1} \sum_{i=1}^{n} (Y_i - \bar{Y})^2\)</span>.</li>
+</ul></li>
+<li>O denominador <span class="math inline">\((n-1)\)</span> é usado para garantir que <span class="math inline">\(s_Y^2\)</span> seja um estimador <strong>não-viesado</strong> de <span class="math inline">\(\sigma_Y^2\)</span>.</li>
+<li>O desvio padrão amostral (<span class="math inline">\(s_Y\)</span>) é a raiz quadrada de <span class="math inline">\(s_Y^2\)</span>.</li>
+</ul>
+</section>
+<section id="erro-padrão-do-estimador" class="level2">
+<h2 class="anchored" data-anchor-id="erro-padrão-do-estimador">Erro Padrão do Estimador</h2>
+<ul>
+<li>O <strong>erro padrão</strong> de um <strong>estimador</strong> é o desvio padrão de sua <strong>distribuição amostral</strong>.</li>
+<li>Para a média amostral: <span class="math inline">\(SE(\bar{Y}) = \sigma_Y / \sqrt{n}\)</span>.</li>
+<li>Na prática, <span class="math inline">\(\sigma_Y\)</span> é desconhecido e é substituído pelo desvio padrão amostral <span class="math inline">\(s_Y\)</span>: <span class="math inline">\(SE(\bar{Y}) = s_Y / \sqrt{n}\)</span>.</li>
+<li>O erro padrão mede a <strong>precisão</strong> com que o estimador é capaz de estimar o parâmetro populacional.</li>
+</ul>
+</section>
+<section id="testes-de-hipóteses" class="level2">
+<h2 class="anchored" data-anchor-id="testes-de-hipóteses">Testes de Hipóteses</h2>
+<div style="font-size: 80%;">
+<ul>
+<li>Um <strong>teste de hipóteses</strong> é um procedimento para tomar uma decisão sobre uma afirmação (hipótese) referente a um <strong>parâmetro populacional</strong>.</li>
+<li><strong>Hipótese Nula (<span class="math inline">\(H_0\)</span>):</strong> A afirmação a ser testada (e.g., <span class="math inline">\(\mu_Y = \mu_{Y,0}\)</span>).</li>
+<li><strong>Hipótese Alternativa (<span class="math inline">\(H_1\)</span>):</strong> A afirmação que se aceita se <span class="math inline">\(H_0\)</span> for rejeitada (e.g., <span class="math inline">\(\mu_Y \ne \mu_{Y,0}\)</span>, <span class="math inline">\(\mu_Y &gt; \mu_{Y,0}\)</span>, <span class="math inline">\(\mu_Y &lt; \mu_{Y,0}\)</span>).</li>
+</ul>
+<!-- ::: {.r-stack} -->
+<div class="fragment fade-in">
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Nota
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A <strong>inferência estatística</strong> é o processo de tirar conclusões sobre uma <strong>população</strong> a partir da análise de uma <strong>amostra aleatória</strong>.</p>
+</div>
+</div>
+</div>
+<div class="fragment fade-in">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Não confundir com <strong>inferência causal</strong> quando o objetivo é tirar conclusões de <strong>causa e efeito</strong>.</p>
+</div>
+</div>
+</div>
+<!-- ::: -->
+</div>
+</section>
+<section id="estatística-de-teste-t" class="level2">
+<h2 class="anchored" data-anchor-id="estatística-de-teste-t">Estatística de Teste t</h2>
+<ul>
+<li>Para testar hipóteses sobre a média populacional <span class="math inline">\(\mu_Y\)</span>, usamos a estatística de teste <span class="math inline">\(t\)</span>.</li>
+<li>Estatística <span class="math inline">\(t = \frac{\bar{Y} - \mu_{Y,0}}{SE(\bar{Y})}\)</span>.</li>
+<li>Em grandes amostras, <span class="math inline">\(t \sim \mathcal{N}(0,1)\)</span> <strong>sob a hipótese nula</strong>.</li>
+</ul>
+<p>. . .</p>
+<div class="fragment fade-in">
+<p>Qual dos conceitos vistos anteriormente garante que a estatísta <span class="math inline">\(t\)</span> converge para normal padrão?</p>
+</div>
+<div class="fragment fade-in">
+<p>R: Teorema Central do Limite!</p>
+</div>
+</section>
+<section id="valor-p-p-value" class="level2">
+<h2 class="anchored" data-anchor-id="valor-p-p-value">Valor-p (p-value)</h2>
+<ul>
+<li><p>O valor-p é a probabilidade de observar um valor da estatística de teste tão extremo ou mais extremo do que o valor realmente observado na amostra, <strong>sob a hipótese nula</strong>.</p></li>
+<li><p>Um valor-p pequeno sugere que a evidência da amostra é inconsistente com a hipótese nula.</p></li>
+</ul>
+</section>
+<section id="nível-de-significância-e-decisão" class="level2">
+<h2 class="anchored" data-anchor-id="nível-de-significância-e-decisão">Nível de Significância e Decisão</h2>
+<div style="font-size: 80%;">
+<ul>
+<li><p><strong>Nível de Significância (<span class="math inline">\(\alpha\)</span>):</strong> Um limite pré-determinado (e.g., 0,10, 0,05, 0,01) para o valor-p.&nbsp;Representa a probabilidade de rejeitar <span class="math inline">\(H_0\)</span> quando ela é verdadeira (Erro Tipo I).</p></li>
+<li><p><strong>Regra de Decisão:</strong></p>
+<ul>
+<li>Se valor-p <span class="math inline">\(&lt; \alpha\)</span>: Rejeite <span class="math inline">\(H_0\)</span>. Há evidência estatística contra a hipótese nula.</li>
+<li>Se valor-p <span class="math inline">\(\ge \alpha\)</span>: Não rejeite <span class="math inline">\(H_0\)</span>. Não há evidência estatística suficiente para rejeitar a hipótese nula.</li>
+</ul></li>
+</ul>
+</div>
+<p>. . .</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Não rejeitar <span class="math inline">\(H_0\)</span> não significa que <span class="math inline">\(H_0\)</span> é verdadeira, apenas que os dados não fornecem evidência para rejeitá-la.</p>
+</div>
+</div>
+</section>
+<section id="visualização-valor-psignificância" class="level2">
+<h2 class="anchored" data-anchor-id="visualização-valor-psignificância">Visualização valor-p/significância</h2>
+<p><img src="images/lec-2/fig3_1.png" class="img-fluid"></p>
+</section>
+<section id="intervalos-de-confiança-ic" class="level2">
+<h2 class="anchored" data-anchor-id="intervalos-de-confiança-ic">Intervalos de Confiança (IC)</h2>
+<div style="font-size: 80%;">
+<p>Um intervalo de confiança para a média populacional <span class="math inline">\(\mu_Y\)</span> é um intervalo de valores plausíveis para <span class="math inline">\(\mu_Y\)</span>, construído a partir dos dados amostrais.</p>
+<ul>
+<li>Um IC de 95% para <span class="math inline">\(\mu_Y\)</span> é:
+<ul>
+<li><span class="math inline">\(\bar{Y} \pm 1.96 \times SE(\bar{Y})\)</span> (para grandes amostras).</li>
+<li><span class="math inline">\(1.96\)</span> é o valor crítico da distribuição normal padrão para um nível de confiança de 95%.</li>
+</ul></li>
+</ul>
+</div>
+<div class="r-stack">
+<div class="fragment fade-in-then-out">
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Um IC de <span class="math inline">\(X\)</span>% significa que, <strong>se repetirmos o processo de amostragem e construção do IC um grande número de vezes</strong>, <span class="math inline">\(X\)</span>% desses intervalos conteriam o verdadeiro valor do parâmetro populacional.</p>
+</div>
+</div>
+</div>
+<div class="fragment fade-in-then-out">
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Não significa que <strong>há <span class="math inline">\(X\)</span>% de probabilidade</strong> de que o intervalo específico contenha o verdadeiro valor!</p>
+</div>
+</div>
+</div>
+<div class="fragment fade-in-then-out">
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Importante
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Há uma relação direta entre testes de hipóteses e intervalos de confiança: se um valor estiver fora do IC, então a hipótese nula seria rejeitada ao nível de significância definido.</p>
+</div>
+</div>
+</div>
+<div class="fragment fade-in-then-out">
+<p>“Professor, na prova vamos ter que consultar as tabelas para fazer os testes e interpretar os resultados?”</p>
+</div>
+<div class="fragment fade-in-then-out">
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Dica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Não! Vamos usar uma regra de bolso: se o valor absoluto da estimativa for maior que o dobro do erro-padrão, o valor está fora do IC e rejeita-se <span class="math inline">\(H_0\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="outras-distribuições" class="level2">
+<h2 class="anchored" data-anchor-id="outras-distribuições">Outras distribuições</h2>
+<div style="font-size: 80%;">
+<ul>
+<li><p><strong>Distribuição Qui-quadrado (<span class="math inline">\(\chi^2\)</span>)</strong>:</p>
+<ul>
+<li><strong>Uso:</strong> utilizada em testes de hipóteses de restrições múltiplas (e.g., Teste de Wald) e para a distribuição amostral de variâncias.</li>
+</ul></li>
+<li><p><strong>Distribuição F</strong></p>
+<ul>
+<li><strong>Uso:</strong> utilizada para testar hipóteses conjuntas sobre coeficientes de regressão (e.g., Teste F) e para comparar variâncias de populações.</li>
+</ul></li>
+<li><p><strong>Distribuição Uniforme</strong></p>
+<ul>
+<li><strong>Uso:</strong> probabilidade constante sobre um determinado intervalo. Base para amostragem aleatória e para modelagem de incerteza em alguns contextos.</li>
+</ul></li>
+</ul>
+</div>
+</section>
+<section id="outras-distribuições-cont." class="level2">
+<h2 class="anchored" data-anchor-id="outras-distribuições-cont.">Outras distribuições (cont.)</h2>
+<ul>
+<li><p><strong>Distribuição Bernoulli / Binomial</strong></p>
+<ul>
+<li><strong>Uso:</strong> Para eventos binários ) ou para a contagem de sucessos em um número fixo de tentativas. Base para modelos de escolha discreta (e.g., Probit, Logit).</li>
+</ul></li>
+<li><p><strong>Distribuição de Poisson</strong></p>
+<ul>
+<li><strong>Uso:</strong> Para a contagem de eventos que ocorrem em um intervalo fixo de tempo ou espaço (e.g., número de acidentes, de patentes, de visitas a um site).</li>
+</ul></li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiada");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiada");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código deslocável","output":"Saída deslocável"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© Copyright 2027, Raphael Gouvea</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Página feita em <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
