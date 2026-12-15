@@ -1,336 +1,5 @@
 [
   {
-    "objectID": "plano_ensino.html",
-    "href": "plano_ensino.html",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "Professor: Raphael Gouvea\nContato: raphael.gouvea@professores.ibmec.edu.br (e-mails serão respondidos em até 2 dias úteis)\nHorário das aulas: Quartas e sextas-feiras, das 09:50 às 11:40\nLocal: A definir\nAcesso ao material da disciplina: https://estudante.ibmec.br/login ou https://www.ibm0288.raphaelgouvea.com/\n\n\n\nO curso tem como objetivo introduzir os alunos às principais técnicas de inferência causal utilizadas em economia, com ênfase na identificação e avaliação de efeitos causais em contextos empíricos.\nAo final do curso, espera-se que os estudantes compreendam os fundamentos da inferência causal, saibam formular hipóteses causais e aplicar métodos como experimentos aleatórios, diferenças-em-diferenças, variáveis instrumentais e regressões descontínuas, dentre outros.\nAlém da base teórica, o curso contará com um componente prático no qual os alunos aprenderão a implementar essas técnicas utilizando a linguagem de programação R, desenvolvendo habilidades para análise de dados e interpretação crítica de resultados empíricos.\n\n\n\nEspera-se integridade absoluta do estudante em todas as atividades acadêmicas. Integridade implica adesão firme a um conjunto de valores, sendo os mais essenciais à comunidade acadêmica baseados no conceito de honestidade em relação ao próprio esforço intelectual e ao dos outros, bem como na busca livre e aberta pelo conhecimento e na discussão em sala de aula. A integridade acadêmica é esperada não apenas em situações formais da disciplina, mas em todos os relacionamentos e interações vinculados ao processo educacional. A entrega de um trabalho por parte de um estudante indica que o trabalho é de sua autoria e toda assistência externa deve ser devidamente reconhecida.\n\n\n\nHá diversas pesquisas convincentes (veja, por exemplo, aqui, aqui, aqui ou aqui) mostrando que estudantes universitários aprendem menos e obtêm notas piores quando utilizam computadores, tablets ou celulares durante as aulas, e que o uso de computadores por um estudante também prejudica a aprendizagem dos colegas ao redor. Minha experiência pessoal confirma isso. Esses efeitos negativos ocorrem mesmo quando os computadores são utilizados exclusivamente para anotações (o que raramente acontece). Diante desse cenário, diversas universidades de ponta no Brasil e no exterior têm adotado políticas de proibição ou restrição do uso de tela (veja, por exemplo, aqui ou aqui).\nAssim, a política de uso de telas para este curso é que não será permitido o uso de computadores, tablets, celulares e quaisquer outros dispositivos similares durante as aulas expositivas! Diferentemente das aulas expositivas, o uso de computadores (mas não de celulares!) será obrigatório nas aulas práticas, pois você irá precisar dele para a realização das atividades. Se você tiver um motivo válido para utilizar seu computador ou tablet em sala (por exemplo, uma deficiência de aprendizagem), podemos discutir uma exceção.\n\n\n\n\n\nFerramentas de IA generativa (como Claude, ChatGPT e GitHub Copilot) tornaram-se parte do ecossistema de programação. No entanto, o uso dessas ferramentas em nossa disciplina deve seguir a lógica de desenvolvimento de competência. Imagine a IA como um estagiário muito rápido, mas ocasionalmente descuidado e sem profundidade teórica. Você é o editor-chefe. Se você não souber estruturar sua análise nem tiver conhecimentos gerais sobre sintaxe, não será capaz de revisar o trabalho da IA. No final, você é o único responsável por cada linha de código e cada interpretação no seu trabalho. Se utilizar IA para auxiliar na programação, você deverá declarar isso explicitamente no seu relatório, detalhando como a ferramenta foi utilizada. O uso não declarado será tratado sob a política de integridade acadêmica.\nRecomendação: Tente resolver os problemas sozinho primeiro. Se travar, use a IA para entender o erro, não para copiar a solução. O verdadeiro aprendizado em R acontece na transição entre o erro e a solução compreendida.\n\n\n\nO uso de ferramentas de IA para a redação integral ou parcial de textos (interpretações de resultados e relatórios) é estritamente proibido. Escrever não é apenas o ato de relatar um resultado, mas sim o processo fundamental de organizar o pensamento causal e testar a lógica dos seus argumentos. Delegar a escrita à IA significa abdicar da principal ferramenta de aprendizado da disciplina. Textos que apresentem as características típicas de geração automatizada (como generalizações vagas, falta de precisão teórica, estruturas circulares ou referências a conteúdos avançados não abordados na disciplina) serão avaliados com rigor, uma vez que o objetivo das avaliações é medir a sua capacidade de articular ideias e não a habilidade de um algoritmo em prever a próxima palavra provável.\n\n\n\n\nO Ibmec está comprometido com a equidade e a inclusão dos nossos alunos. Em caso de dificuldades acadêmicas, emocionais ou de adaptação, os estudantes podem contar com o apoio do setor CASA, que oferece atendimento personalizado ao longo da trajetória universitária. Para mais informações: https://blog.ibmec.br/noticias/suporte-ao-aluno-com-o-setor-casa-ibmec-insights/\n\n\n\nAs avaliações de aprendizagem do estudante serão expressas por meio das seguintes notas:\n\nAvaliação Parcial 1 (AP1): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Parcial 2 (AP2): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Continuada (AC): avaliação individual, composta por uma apresentação e um trabalho aplicado (10 pts).\nAvaliação Substitutiva (AS): avaliação individual, realizada em sala de aula e sem consulta (10 pts). A AS poderá cobrir todo o conteúdo do semestre.\n\nA nota final (NF) do aluno equivale à média ponderada das avaliações parciais AP1, AP2 e AC, com os pesos de 40%, 40% e 20%, respectivamente, ou seja:\n\\[NF = (0,4 \\times AP1) + (0,4 \\times AP2) + (0,2 \\times AC)\\]\nRespeitado o limite mínimo de frequência de 75%, será considerado aprovado o aluno que obtiver NF igual ou superior a 7 (sete).\nO aluno poderá se submeter a uma Avaliação Substitutiva (AS) nas seguintes situações:\nI. Caso tenha ficado impossibilitado de realizar uma das Avaliações Parciais; II. Caso tenha obtido NF menor do que 7 (sete); III. Caso esteja aprovado, mas deseje aumentar sua NF.\nPara os casos previstos no inciso I, a nota da AS substituirá a nota da Avaliação Parcial não realizada. Para os casos previstos nos incisos II e III, a nota da AS substituirá a nota da AP1 ou a da AP2, a que for menor.\n\n\n\n\n\n\nStock, James H., and M. Watson. Introduction to econometrics. Fourth edition, global edition. Pearson. 2020\nStock, James H., e M. Watson. Econometria. 1ª edição. Pearson. 2004 (disponível na biblioteca).\n\nObservação: A 1ª edição pode ser utilizada pelo estudante sem maiores consequências, uma vez que os conteúdos introduzidos na versão mais atual serão discutidos em sala e sinalizados pelo professor.\n\nAngrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\n\n\n\n\n\nAngrist, D. J., Pischke, J. Mostly Harmless Econometrics: An Empiricist’s Companion. 1st Edition. Princeton University Press. 2009.\nCunningham, S. Causal Inference: the mixtape. Yale University Press. 1st Edition. 2021.\nHuntington-Klein, N. The Effect: An Introduction to Research Design and Causality. Chapman & Hall. 2nd Edition. 2025.\n\n\n\n\n\nO curso está organizado em oito seções temáticas, cuja distribuição ao longo do semestre é apresentada no cronograma.\nSeção 1 – Revisão de probabilidade e estatística. Variáveis aleatórias e distribuições de probabilidade. Esperança e variância condicional, Lei dos Grandes Números e Teorema Central do Limite. Propriedades de estimadores, erro-padrão, testes de hipóteses, valor-p e intervalos de confiança.\nSeção 2 – Introdução à inferência causal e experimentos aleatórios. Desenho de pesquisa e identificação. Correlação versus causalidade. Modelo de resultados potenciais (Rubin). O problema fundamental da inferência causal. As hipóteses de SUTVA e independência condicional. Viés de seleção, aleatorização como solução. Ameaças à validade interna e externa em estudos experimentais.\nSeção 3 – Inferência causal baseada em regressões. Modelo de regressão linear simples e múltipla. Estimador de MQO e suas propriedades. Erros-padrão robustos à heterocedasticidade e inferência estatística. Viés de variável omitida. Hipóteses necessárias para interpretação causal. Hipótese de independência condicional, distinção entre controles bons e ruins e problema da multicolinearidade.\nSeção 4 – Dados em painel. Estrutura de dados em painel. Modelos em primeiras diferenças, efeitos fixos de entidade e de tempo e o modelo de efeitos fixos duplos.Hipóteses de identificação, correlação serial dos resíduos e erros-padrão clusterizados.\nSeção 5 – Variável dependente limitada. Modelo de probabilidade linear e interpretação dos coeficientes estimados. Modelos não lineares probit e logit. Estimação por máxima verossimilhança, inferência e medidas de ajuste.\nSeção 6 – Variáveis instrumentais. Condições de relevância e exogeneidade dos instrumentos. Mínimos quadrados em dois estágios (MQ2E). Identificação e sobreidentificação. Instrumento Bartik.\nSeção 7 – Diferenças-em-diferenças. Estimador DD 2x2. Hipótese de tendências paralelas e equivalência com o modelo de efeitos fixos duplos. Estimar DD 2xT (event study). Os problemas do estimador de efeitos fixos duplos sob adoção escalonada. DD com tratamento contínuo.\nSeção 8 – Regressão descontínua. Regressão discontínua sharp. Hipótese de suavidade, identificação do efeito causal local e escolha de forma funcional. Regressão discontínua fuzzy, variáveis instrumentais e testes de validação do desenho de pesquisa. Efeito tratamento local.\nClique aqui para calendário acadêmico completo do IBMEC.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#informações-gerais",
-    "href": "plano_ensino.html#informações-gerais",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "Professor: Raphael Gouvea\nContato: raphael.gouvea@professores.ibmec.edu.br (e-mails serão respondidos em até 2 dias úteis)\nHorário das aulas: Quartas e sextas-feiras, das 09:50 às 11:40\nLocal: A definir\nAcesso ao material da disciplina: https://estudante.ibmec.br/login ou https://www.ibm0288.raphaelgouvea.com/",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#aprendizado-esperado",
-    "href": "plano_ensino.html#aprendizado-esperado",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "O curso tem como objetivo introduzir os alunos às principais técnicas de inferência causal utilizadas em economia, com ênfase na identificação e avaliação de efeitos causais em contextos empíricos.\nAo final do curso, espera-se que os estudantes compreendam os fundamentos da inferência causal, saibam formular hipóteses causais e aplicar métodos como experimentos aleatórios, diferenças-em-diferenças, variáveis instrumentais e regressões descontínuas, dentre outros.\nAlém da base teórica, o curso contará com um componente prático no qual os alunos aprenderão a implementar essas técnicas utilizando a linguagem de programação R, desenvolvendo habilidades para análise de dados e interpretação crítica de resultados empíricos.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#integridade-acadêmica",
-    "href": "plano_ensino.html#integridade-acadêmica",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "Espera-se integridade absoluta do estudante em todas as atividades acadêmicas. Integridade implica adesão firme a um conjunto de valores, sendo os mais essenciais à comunidade acadêmica baseados no conceito de honestidade em relação ao próprio esforço intelectual e ao dos outros, bem como na busca livre e aberta pelo conhecimento e na discussão em sala de aula. A integridade acadêmica é esperada não apenas em situações formais da disciplina, mas em todos os relacionamentos e interações vinculados ao processo educacional. A entrega de um trabalho por parte de um estudante indica que o trabalho é de sua autoria e toda assistência externa deve ser devidamente reconhecida.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#política-de-uso-de-telas",
-    "href": "plano_ensino.html#política-de-uso-de-telas",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "Há diversas pesquisas convincentes (veja, por exemplo, aqui, aqui, aqui ou aqui) mostrando que estudantes universitários aprendem menos e obtêm notas piores quando utilizam computadores, tablets ou celulares durante as aulas, e que o uso de computadores por um estudante também prejudica a aprendizagem dos colegas ao redor. Minha experiência pessoal confirma isso. Esses efeitos negativos ocorrem mesmo quando os computadores são utilizados exclusivamente para anotações (o que raramente acontece). Diante desse cenário, diversas universidades de ponta no Brasil e no exterior têm adotado políticas de proibição ou restrição do uso de tela (veja, por exemplo, aqui ou aqui).\nAssim, a política de uso de telas para este curso é que não será permitido o uso de computadores, tablets, celulares e quaisquer outros dispositivos similares durante as aulas expositivas! Diferentemente das aulas expositivas, o uso de computadores (mas não de celulares!) será obrigatório nas aulas práticas, pois você irá precisar dele para a realização das atividades. Se você tiver um motivo válido para utilizar seu computador ou tablet em sala (por exemplo, uma deficiência de aprendizagem), podemos discutir uma exceção.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#política-de-uso-de-inteligência-artificial",
-    "href": "plano_ensino.html#política-de-uso-de-inteligência-artificial",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "Ferramentas de IA generativa (como Claude, ChatGPT e GitHub Copilot) tornaram-se parte do ecossistema de programação. No entanto, o uso dessas ferramentas em nossa disciplina deve seguir a lógica de desenvolvimento de competência. Imagine a IA como um estagiário muito rápido, mas ocasionalmente descuidado e sem profundidade teórica. Você é o editor-chefe. Se você não souber estruturar sua análise nem tiver conhecimentos gerais sobre sintaxe, não será capaz de revisar o trabalho da IA. No final, você é o único responsável por cada linha de código e cada interpretação no seu trabalho. Se utilizar IA para auxiliar na programação, você deverá declarar isso explicitamente no seu relatório, detalhando como a ferramenta foi utilizada. O uso não declarado será tratado sob a política de integridade acadêmica.\nRecomendação: Tente resolver os problemas sozinho primeiro. Se travar, use a IA para entender o erro, não para copiar a solução. O verdadeiro aprendizado em R acontece na transição entre o erro e a solução compreendida.\n\n\n\nO uso de ferramentas de IA para a redação integral ou parcial de textos (interpretações de resultados e relatórios) é estritamente proibido. Escrever não é apenas o ato de relatar um resultado, mas sim o processo fundamental de organizar o pensamento causal e testar a lógica dos seus argumentos. Delegar a escrita à IA significa abdicar da principal ferramenta de aprendizado da disciplina. Textos que apresentem as características típicas de geração automatizada (como generalizações vagas, falta de precisão teórica, estruturas circulares ou referências a conteúdos avançados não abordados na disciplina) serão avaliados com rigor, uma vez que o objetivo das avaliações é medir a sua capacidade de articular ideias e não a habilidade de um algoritmo em prever a próxima palavra provável.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#suporte-ao-aluno",
-    "href": "plano_ensino.html#suporte-ao-aluno",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "O Ibmec está comprometido com a equidade e a inclusão dos nossos alunos. Em caso de dificuldades acadêmicas, emocionais ou de adaptação, os estudantes podem contar com o apoio do setor CASA, que oferece atendimento personalizado ao longo da trajetória universitária. Para mais informações: https://blog.ibmec.br/noticias/suporte-ao-aluno-com-o-setor-casa-ibmec-insights/",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#avaliação",
-    "href": "plano_ensino.html#avaliação",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "As avaliações de aprendizagem do estudante serão expressas por meio das seguintes notas:\n\nAvaliação Parcial 1 (AP1): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Parcial 2 (AP2): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Continuada (AC): avaliação individual, composta por uma apresentação e um trabalho aplicado (10 pts).\nAvaliação Substitutiva (AS): avaliação individual, realizada em sala de aula e sem consulta (10 pts). A AS poderá cobrir todo o conteúdo do semestre.\n\nA nota final (NF) do aluno equivale à média ponderada das avaliações parciais AP1, AP2 e AC, com os pesos de 40%, 40% e 20%, respectivamente, ou seja:\n\\[NF = (0,4 \\times AP1) + (0,4 \\times AP2) + (0,2 \\times AC)\\]\nRespeitado o limite mínimo de frequência de 75%, será considerado aprovado o aluno que obtiver NF igual ou superior a 7 (sete).\nO aluno poderá se submeter a uma Avaliação Substitutiva (AS) nas seguintes situações:\nI. Caso tenha ficado impossibilitado de realizar uma das Avaliações Parciais; II. Caso tenha obtido NF menor do que 7 (sete); III. Caso esteja aprovado, mas deseje aumentar sua NF.\nPara os casos previstos no inciso I, a nota da AS substituirá a nota da Avaliação Parcial não realizada. Para os casos previstos nos incisos II e III, a nota da AS substituirá a nota da AP1 ou a da AP2, a que for menor.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#bibliografia",
-    "href": "plano_ensino.html#bibliografia",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "Stock, James H., and M. Watson. Introduction to econometrics. Fourth edition, global edition. Pearson. 2020\nStock, James H., e M. Watson. Econometria. 1ª edição. Pearson. 2004 (disponível na biblioteca).\n\nObservação: A 1ª edição pode ser utilizada pelo estudante sem maiores consequências, uma vez que os conteúdos introduzidos na versão mais atual serão discutidos em sala e sinalizados pelo professor.\n\nAngrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\n\n\n\n\n\nAngrist, D. J., Pischke, J. Mostly Harmless Econometrics: An Empiricist’s Companion. 1st Edition. Princeton University Press. 2009.\nCunningham, S. Causal Inference: the mixtape. Yale University Press. 1st Edition. 2021.\nHuntington-Klein, N. The Effect: An Introduction to Research Design and Causality. Chapman & Hall. 2nd Edition. 2025.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "plano_ensino.html#conteúdo-programático",
-    "href": "plano_ensino.html#conteúdo-programático",
-    "title": "Plano de Ensino",
-    "section": "",
-    "text": "O curso está organizado em oito seções temáticas, cuja distribuição ao longo do semestre é apresentada no cronograma.\nSeção 1 – Revisão de probabilidade e estatística. Variáveis aleatórias e distribuições de probabilidade. Esperança e variância condicional, Lei dos Grandes Números e Teorema Central do Limite. Propriedades de estimadores, erro-padrão, testes de hipóteses, valor-p e intervalos de confiança.\nSeção 2 – Introdução à inferência causal e experimentos aleatórios. Desenho de pesquisa e identificação. Correlação versus causalidade. Modelo de resultados potenciais (Rubin). O problema fundamental da inferência causal. As hipóteses de SUTVA e independência condicional. Viés de seleção, aleatorização como solução. Ameaças à validade interna e externa em estudos experimentais.\nSeção 3 – Inferência causal baseada em regressões. Modelo de regressão linear simples e múltipla. Estimador de MQO e suas propriedades. Erros-padrão robustos à heterocedasticidade e inferência estatística. Viés de variável omitida. Hipóteses necessárias para interpretação causal. Hipótese de independência condicional, distinção entre controles bons e ruins e problema da multicolinearidade.\nSeção 4 – Dados em painel. Estrutura de dados em painel. Modelos em primeiras diferenças, efeitos fixos de entidade e de tempo e o modelo de efeitos fixos duplos.Hipóteses de identificação, correlação serial dos resíduos e erros-padrão clusterizados.\nSeção 5 – Variável dependente limitada. Modelo de probabilidade linear e interpretação dos coeficientes estimados. Modelos não lineares probit e logit. Estimação por máxima verossimilhança, inferência e medidas de ajuste.\nSeção 6 – Variáveis instrumentais. Condições de relevância e exogeneidade dos instrumentos. Mínimos quadrados em dois estágios (MQ2E). Identificação e sobreidentificação. Instrumento Bartik.\nSeção 7 – Diferenças-em-diferenças. Estimador DD 2x2. Hipótese de tendências paralelas e equivalência com o modelo de efeitos fixos duplos. Estimar DD 2xT (event study). Os problemas do estimador de efeitos fixos duplos sob adoção escalonada. DD com tratamento contínuo.\nSeção 8 – Regressão descontínua. Regressão discontínua sharp. Hipótese de suavidade, identificação do efeito causal local e escolha de forma funcional. Regressão discontínua fuzzy, variáveis instrumentais e testes de validação do desenho de pesquisa. Efeito tratamento local.\nClique aqui para calendário acadêmico completo do IBMEC.",
-    "crumbs": [
-      "Plano de Ensino"
-    ]
-  },
-  {
-    "objectID": "slides/lec-2.html#variáveis-aleatórias-e-distribuições-de-probabilidade",
-    "href": "slides/lec-2.html#variáveis-aleatórias-e-distribuições-de-probabilidade",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Variáveis Aleatórias e Distribuições de Probabilidade",
-    "text": "Variáveis Aleatórias e Distribuições de Probabilidade\n\nUma variável aleatória (VA) é uma quantificação numérica de um resultado de um experimento aleatório.\nExistem dois tipos principais de variáveis aleatórias:\n\nVariável Aleatória Discreta: Pode assumir um número finito ou contável de valores.\nVariável Aleatória Contínua: Pode assumir qualquer valor em um intervalo específico."
-  },
-  {
-    "objectID": "slides/lec-2.html#distribuição-de-probabilidade-de-uma-va-discreta",
-    "href": "slides/lec-2.html#distribuição-de-probabilidade-de-uma-va-discreta",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Distribuição de Probabilidade de uma VA Discreta",
-    "text": "Distribuição de Probabilidade de uma VA Discreta\nA distribuição de probabilidade de uma VA discreta é uma lista de todos os valores possíveis da VA e as probabilidades associadas a cada valor.\n\nFunção de Probabilidade:\n\n\\(P(Y = y_i)\\) para cada valor \\(y_i\\).\nA soma de todas as probabilidades deve ser igual a 1."
-  },
-  {
-    "objectID": "slides/lec-2.html#distribuição-acumulada",
-    "href": "slides/lec-2.html#distribuição-acumulada",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Distribuição Acumulada",
-    "text": "Distribuição Acumulada\nA Função de Distribuição Acumulada (FDA) para qualquer VA é a probabilidade de que a VA seja menor ou igual a um determinado valor:\n\n\\(F(y) = P(Y \\le y)\\).\nPara VA discreta: \\(F(y) = \\sum P(Y = y_i)\\) para \\(y_i \\le y\\).\nPara VA contínua: \\(F(y) = \\int_{-\\infty}^{y} f(t) dt\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#distribuições-conjuntas",
-    "href": "slides/lec-2.html#distribuições-conjuntas",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Distribuições Conjuntas",
-    "text": "Distribuições Conjuntas\nDistribuição de Probabilidade Conjunta: Descreve a probabilidade de duas ou mais VAs ocorrerem simultaneamente.\n\n\\(P(X=x, Y=y)\\) para discretas.\n\\(f(x,y)\\) para contínuas."
-  },
-  {
-    "objectID": "slides/lec-2.html#distribuições-marginais",
-    "href": "slides/lec-2.html#distribuições-marginais",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Distribuições Marginais",
-    "text": "Distribuições Marginais\nDistribuição de Probabilidade Marginal: A distribuição de probabilidade de uma única VA, obtida a partir da distribuição conjunta.\n\nPara discretas: \\(P(Y=y) = \\sum_x P(X=x, Y=y)\\) para todos os \\(x\\).\nPara contínuas: \\(f(y) = \\int_{-\\infty}^{\\infty} f(x,y) dx\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#distribuições-condicionais",
-    "href": "slides/lec-2.html#distribuições-condicionais",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Distribuições Condicionais",
-    "text": "Distribuições Condicionais\nA distribuição de probabilidade condicional de \\(Y\\) dado \\(X=x\\) é a distribuição de \\(Y\\) para uma dada observação de \\(X\\):\n\n\\(P(Y=y | X=x) = P(X=x, Y=y) / P(X=x)\\).\n\\(f(y|x) = f(x,y) / f(x)\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#independência-estatística",
-    "href": "slides/lec-2.html#independência-estatística",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Independência Estatística",
-    "text": "Independência Estatística\n\\(X\\) e \\(Y\\) são independentes se a distribuição condicional de \\(Y\\) dado \\(X\\) é igual à distribuição marginal de \\(Y\\): \\(P(Y=y | X=x) = P(Y=y)\\).\nUma condição equivalente é que a distribuição conjunta seja o produto das distribuições marginais.\n\n\\(P(X=x, Y=y) = P(X=x) P(Y=y)\\).\n\n. . .\n\n\n\n\n\n\nImportante\n\n\n\nSe \\(X\\) e \\(Y\\) são independentes, saber o valor de \\(X\\) não fornece informação sobre \\(Y\\)!"
-  },
-  {
-    "objectID": "slides/lec-2.html#esperança-matemática-média",
-    "href": "slides/lec-2.html#esperança-matemática-média",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Esperança Matemática (Média)",
-    "text": "Esperança Matemática (Média)\nA esperança matemática ou valor esperado de uma VA é sua média ou valor central.\n\nPara VA discreta: \\(E(Y) = \\sum y_i P(Y=y_i)\\).\nPara VA contínua: \\(E(Y) = \\int y f(y) dy\\).\nRepresenta o valor médio de \\(Y\\) em um grande número de experimentos ou ocorrências repetidas."
-  },
-  {
-    "objectID": "slides/lec-2.html#variância-e-desvio-padrão",
-    "href": "slides/lec-2.html#variância-e-desvio-padrão",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Variância e Desvio Padrão",
-    "text": "Variância e Desvio Padrão\nA variância mede a dispersão ou o espalhamento da distribuição de \\(Y\\) em torno de sua média.\n\n\\(Var(Y) = E[(Y - E(Y))^2]\\).\n\\(Var(Y) = E(Y^2) - [E(Y)]^2\\).\n\n. . .\nO desvio padrão \\(\\sigma_Y\\) é a raiz quadrada da variância.\n. . .\n\n\n\n\n\n\nImportante\n\n\n\nO desvio padrão tem a mesma unidade de medida da VA original!"
-  },
-  {
-    "objectID": "slides/lec-2.html#covariância",
-    "href": "slides/lec-2.html#covariância",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Covariância",
-    "text": "Covariância\nA covariância mede o grau de associação linear entre duas VAs.\n\n\\(Cov(X,Y) = E[(X - E(X))(Y - E(Y))]\\).\n\\(Cov(X,Y) = E(XY) - E(X)E(Y)\\).\n\n. . .\n\n\nQual a interpretação se \\(Cov(X,Y) &gt; 0\\)?\n\n\nE se \\(Cov(X,Y) &lt; 0\\)?\n\n\nE se \\(Cov(X,Y) = 0\\)?\n\n\n. . .\n\n\n\n\n\n\nImportante\n\n\n\nSe \\(X\\) e \\(Y\\) são independentes, \\(Cov(X,Y) = 0\\)!"
-  },
-  {
-    "objectID": "slides/lec-2.html#correlação",
-    "href": "slides/lec-2.html#correlação",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Correlação",
-    "text": "Correlação\n\nO coeficiente de correlação \\(\\rho_{XY}\\) normaliza a covariância, tornando-a uma medida sem unidade.\n\\(\\rho_{XY} = \\frac{Cov(X,Y)}{\\sigma_X \\sigma_Y}\\).\nOs valores variam de -1 a +1.\n\n+1 indica uma relação linear positiva perfeita.\n-1 indica uma relação linear negativa perfeita.\n0 indica ausência de relação linear."
-  },
-  {
-    "objectID": "slides/lec-2.html#esperança-condicional",
-    "href": "slides/lec-2.html#esperança-condicional",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Esperança Condicional",
-    "text": "Esperança Condicional\nA esperança condicional é a média de \\(Y\\) quando \\(X\\) assume um valor específico \\(x\\).\n\nPara discretas: \\(E(Y|X=x) = \\sum y P(Y=y|X=x)\\).\nPara contínuas: \\(E(Y|X=x) = \\int y f(y|x) dy\\).\nA esperança condicional é uma função de \\(X\\).\n\n. . .\n\n\n\n\n\n\nImportante\n\n\n\nA experança condicional é um conceito chave para a análise de regressão."
-  },
-  {
-    "objectID": "slides/lec-2.html#lei-das-expectativas-iteradas",
-    "href": "slides/lec-2.html#lei-das-expectativas-iteradas",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Lei das Expectativas Iteradas",
-    "text": "Lei das Expectativas Iteradas\nA Lei das Expectativas Iteradas afirma que a esperança incondicional de \\(Y\\) é a esperança da esperança condicional de \\(Y\\) dado \\(X\\).\n\n\\(E(Y) = E[E(Y|X)]\\).\n\n. . .\n\n\n\n\n\n\nDica\n\n\n\nIsso significa que a média geral de \\(Y\\) pode ser calculada como uma média ponderada das médias condicionais de \\(Y\\) para cada valor de \\(X\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#variância-condicional",
-    "href": "slides/lec-2.html#variância-condicional",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Variância Condicional",
-    "text": "Variância Condicional\nA variância condicional é a variância de \\(Y\\) quando \\(X\\) assume um valor específico \\(x\\).\n\n\\(Var(Y|X=x) = E[(Y - E(Y|X=x))^2 | X=x]\\).\nÉ uma medida da dispersão de \\(Y\\) em torno de sua média condicional.\n\n. . .\nRelembrando: Qual a relação deste conceito com o termo homocedásticidade?"
-  },
-  {
-    "objectID": "slides/lec-2.html#a-distribuição-normal",
-    "href": "slides/lec-2.html#a-distribuição-normal",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "A Distribuição Normal",
-    "text": "A Distribuição Normal\n\nA distribuição normal é caracterizada por dois parâmetros:\n\n\\(\\mu\\) (média)\n\\(\\sigma^2\\) (variância)\n\nRepresentada como \\(N(\\mu, \\sigma^2)\\).\nA distribuição normal padrão é um caso especial da distribuição normal com \\(\\mu=0\\) e \\(\\sigma^2=1\\).\nQualquer VA normal \\(Y\\) pode ser padronizada para \\(Z\\) usando a transformação: \\(Z = \\frac{Y - \\mu}{\\sigma}\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#a-distribuição-normal-1",
-    "href": "slides/lec-2.html#a-distribuição-normal-1",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "A Distribuição Normal",
-    "text": "A Distribuição Normal"
-  },
-  {
-    "objectID": "slides/lec-2.html#lei-dos-grandes-números",
-    "href": "slides/lec-2.html#lei-dos-grandes-números",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Lei dos Grandes Números",
-    "text": "Lei dos Grandes Números\n\nA Lei dos Grandes Números (LLN) estabelece que a média amostral (\\(\\bar{Y}\\)) de uma sequência de VAs independentes e identicamente distribuídas (i.i.d.) converge em probabilidade para a média populacional (\\(\\mu_Y\\)) à medida que o tamanho da amostra (\\(n\\)) aumenta.\nFormalmente: \\(\\bar{Y}\\) \\(\\xrightarrow{p}\\) \\(\\mu_Y\\).\nA LLN garante que a média amostral é um estimador consistente da média populacional."
-  },
-  {
-    "objectID": "slides/lec-2.html#simulação-da-lln",
-    "href": "slides/lec-2.html#simulação-da-lln",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Simulação da LLN",
-    "text": "Simulação da LLN\n\n\nVeja o código\n# Utilizar conjunto de pacotes tidyverse\nlibrary(tidyverse)\n\n\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.2.1     ✔ readr     2.2.0\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.3     ✔ tibble    3.3.1\n✔ lubridate 1.9.5     ✔ tidyr     1.3.2\n✔ purrr     1.2.2     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors\n\n\nVeja o código\n# Parâmetros para Simulação\n\nset.seed(123) # Para reprodutibilidade dos resultados\nprob_sucesso &lt;- 0.7 # A \"verdadeira\" média populacional (p) para uma distribuição Bernoulli\nmax_amostra &lt;- 5000 # Tamanho máximo da amostra para simular\n\n# Criar uma base de dados para receber os dados simulados\n# Usar função 'map' (do pacote purrr) para aplicar funções a cada linha\nsim_data &lt;- tibble(n = 1:max_amostra) %&gt;%\n  mutate(\n    # Gerar 'n' observações de uma Bernoulli para cada 'n'\n    amostras = map(n, ~rbinom(.x, size = 1, prob = prob_sucesso)),\n    # Calcular a média de cada amostra gerada\n    mean_sample = map_dbl(amostras, mean)\n  )\n\n# --- Visualização dos Resultados com 'ggplot2' ---\nggplot(sim_data, aes(x = n, y = mean_sample)) +\n  # Linha que representa a evolução da média amostral\n  geom_line(aes(color = \"Média Amostral\"), linewidth = 0.8) +\n  # Linha horizontal para a verdadeira média populacional\n  geom_hline(aes(yintercept = prob_sucesso, color = \"Média Populacional\"),\n             linetype = \"dashed\", linewidth = 1) +\n  # Configurações de cores e legendas para as linhas\n  scale_color_manual(\n    name = NULL, # Remove o título da legenda\n    values = c(\"Média Amostral\" = \"darkblue\", \"Média Populacional\" = \"red\"),\n    labels = c(\n      \"Média Amostral\" = \"Média Amostral\",\n      \"Média Populacional\" = paste(\"Média Populacional (p =\", prob_sucesso, \")\")\n    )\n  ) +\n  # Títulos e rótulos dos eixos\n  labs(\n    title = \"Demonstração da Lei dos Grandes Números\",\n    x = \"Tamanho da Amostra (n)\",\n    y = \"Média Amostral\"\n  ) +\n  # Limita o eixo Y para a escala de 0 a 1 (adequado para Bernoulli)\n  ylim(0, 1) +\n  # Tema visual minimalista para o gráfico\n  theme_minimal() +\n  # Ajustes finos no tema (título centralizado, posição da legenda)\n  theme(\n    plot.title = element_text(hjust = 0.5, face = \"bold\"),\n    legend.position = \"topright\"\n  )"
-  },
-  {
-    "objectID": "slides/lec-2.html#teorema-do-central-do-limite",
-    "href": "slides/lec-2.html#teorema-do-central-do-limite",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Teorema do Central do Limite",
-    "text": "Teorema do Central do Limite\nO Teorema Central do Limite (CLT) afirma que, sob certas condições (principalmente variância finita), a distribuição da média amostral (\\(\\bar{Y}\\)) se aproxima de uma distribuição normal à medida que o tamanho da amostra (\\(n\\)) se torna grande.\n\nFormalmente: \\(Z \\xrightarrow{d} N(0,1)\\).\n\n\n\n\n\n\n\nImportante\n\n\n\n\nO TLC é crucial porque permite a inferência estatística para grandes amostras mesmo que a população original não seja normalmente distribuída."
-  },
-  {
-    "objectID": "slides/lec-2.html#simulação-do-clt",
-    "href": "slides/lec-2.html#simulação-do-clt",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Simulação do CLT",
-    "text": "Simulação do CLT\n\n\nVeja o código\nlibrary(tidyverse)\n\n# Parâmetros para Simulação\nreps &lt;- 10000\nsample_sizes &lt;- c(2, 5, 25, 100)\nset.seed(123)\n\n# 1. Criar a estrutura de dados simulados\ndf_sim &lt;- crossing(\n    rep = 1:reps, \n    n = sample_sizes\n  ) %&gt;%\n  # Para cada combinação, geramos a média de n sorteios de Bernoulli(0.5)\n  # Usamos rowwise() ou agrupamos por rep e n\n  group_by(rep, n) %&gt;% \n  mutate(\n    sample_mean = mean(rbinom(n, 1, 0.5))\n  ) %&gt;% \n  ungroup() %&gt;%\n  # Calculamos a estatística padronizada\n  mutate(\n    std_sample_mean = sqrt(n) * (sample_mean - 0.5) / 0.5,\n    n_label = str_glue(\"n = {n}\") # Cria labels melhores para o gráfico\n  ) %&gt;% \n  # Garantir que a ordem dos painéis siga a ordem numérica de n\n  mutate(n_label = fct_reorder(n_label, n))\n\n# 2. Criar o gráfico\nggplot(df_sim, aes(x = std_sample_mean)) +\n  geom_histogram(aes(y = after_stat(density)), \n                 bins = 40, \n                 fill = \"steelblue\", \n                 color = \"white\") +\n  stat_function(fun = dnorm, \n                color = \"darkred\", \n                linewidth = 1) +\n  facet_wrap(~ n_label, scales = \"fixed\") +\n  coord_cartesian(xlim = c(-3, 3), ylim = c(0, 0.8)) +\n  labs(\n    title = \"Teorema Central do Limite\",\n    subtitle = \"Aproximação da Bernoulli(0.5) para a Normal Padrão\",\n    x = \"Estatística de Teste Padronizada\",\n    y = \"Densidade\"\n  ) +\n  theme_minimal()"
-  },
-  {
-    "objectID": "slides/lec-2.html#amostragem-e-a-média-amostral",
-    "href": "slides/lec-2.html#amostragem-e-a-média-amostral",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Amostragem e a Média Amostral",
-    "text": "Amostragem e a Média Amostral\n\nUma amostra aleatória simples consiste em \\(n\\) observações \\(Y_1, Y_2, \\dots, Y_n\\) independentes e identicamente distribuídas (i.i.d.) da população.\nA média amostral é um estimador da média populacional \\(\\mu_Y\\): \\(\\bar{Y} = \\frac{1}{n} \\sum_{i=1}^{n} Y_i\\)\n\n. . .\n\n\n\n\n\n\n\n\nImportante\n\n\n\nUm estimador é uma função de uma amostra de dados selecionados aleatoriamente. Uma estimativa é o valor número do estimador para uma amostra específica.\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nUm estimador é uma variável aleatória! Uma estimativa é um número não aleatório!\n\n\n\n\nA média amostral é o único estimador possível da média populacional?\n\n\nQuais outros estimadores para média populacional vocês conseguem pensar?\n\n\nSe existem vários estimadores para o mesmo parâmetro, como escolher entre eles?"
-  },
-  {
-    "objectID": "slides/lec-2.html#propriedades-do-estimador-de-média",
-    "href": "slides/lec-2.html#propriedades-do-estimador-de-média",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Propriedades do Estimador de Média",
-    "text": "Propriedades do Estimador de Média\n\nNão-viesado (Unbiased): \\(E(\\bar{Y}) = \\mu_Y\\).\n\nEm média, o estimador acerta o verdadeiro valor do parâmetro populacional.\n\nConsistente (Consistent): \\(\\bar{Y}\\) \\(\\xrightarrow{p}\\) \\(\\mu_Y\\).\n\nÀ medida que o tamanho da amostra aumenta, o estimador converge para o verdadeiro valor do parâmetro.\n\n\n. . .\n\nQual dos conceitos vistos anteriormente garante que o estimador da média é consistente?\n\n\nR: Lei dos Grandes Números!\n\n. . .\n\nVariância: \\(Var(\\bar{Y}) = \\sigma_Y^2 / n\\).\n\nA variância da média amostral diminui com o aumento do tamanho da amostra."
-  },
-  {
-    "objectID": "slides/lec-2.html#estimador-da-variância",
-    "href": "slides/lec-2.html#estimador-da-variância",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Estimador da Variância",
-    "text": "Estimador da Variância\n\nA variância amostral (\\(s_Y^2\\)) é um estimador da variância populacional (\\(\\sigma_Y^2\\)).\n\n\\(s_Y^2 = \\frac{1}{n-1} \\sum_{i=1}^{n} (Y_i - \\bar{Y})^2\\).\n\nO denominador \\((n-1)\\) é usado para garantir que \\(s_Y^2\\) seja um estimador não-viesado de \\(\\sigma_Y^2\\).\nO desvio padrão amostral (\\(s_Y\\)) é a raiz quadrada de \\(s_Y^2\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#erro-padrão-do-estimador",
-    "href": "slides/lec-2.html#erro-padrão-do-estimador",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Erro Padrão do Estimador",
-    "text": "Erro Padrão do Estimador\n\nO erro padrão de um estimador é o desvio padrão de sua distribuição amostral.\nPara a média amostral: \\(SE(\\bar{Y}) = \\sigma_Y / \\sqrt{n}\\).\nNa prática, \\(\\sigma_Y\\) é desconhecido e é substituído pelo desvio padrão amostral \\(s_Y\\): \\(SE(\\bar{Y}) = s_Y / \\sqrt{n}\\).\nO erro padrão mede a precisão com que o estimador é capaz de estimar o parâmetro populacional."
-  },
-  {
-    "objectID": "slides/lec-2.html#testes-de-hipóteses",
-    "href": "slides/lec-2.html#testes-de-hipóteses",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Testes de Hipóteses",
-    "text": "Testes de Hipóteses\n\n\nUm teste de hipóteses é um procedimento para tomar uma decisão sobre uma afirmação (hipótese) referente a um parâmetro populacional.\nHipótese Nula (\\(H_0\\)): A afirmação a ser testada (e.g., \\(\\mu_Y = \\mu_{Y,0}\\)).\nHipótese Alternativa (\\(H_1\\)): A afirmação que se aceita se \\(H_0\\) for rejeitada (e.g., \\(\\mu_Y \\ne \\mu_{Y,0}\\), \\(\\mu_Y &gt; \\mu_{Y,0}\\), \\(\\mu_Y &lt; \\mu_{Y,0}\\)).\n\n\n\n\n\n\n\n\n\nNota\n\n\n\nA inferência estatística é o processo de tirar conclusões sobre uma população a partir da análise de uma amostra aleatória.\n\n\n\n\n\n\n\n\n\n\nDica\n\n\n\nNão confundir com inferência causal quando o objetivo é tirar conclusões de causa e efeito."
-  },
-  {
-    "objectID": "slides/lec-2.html#estatística-de-teste-t",
-    "href": "slides/lec-2.html#estatística-de-teste-t",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Estatística de Teste t",
-    "text": "Estatística de Teste t\n\nPara testar hipóteses sobre a média populacional \\(\\mu_Y\\), usamos a estatística de teste \\(t\\).\nEstatística \\(t = \\frac{\\bar{Y} - \\mu_{Y,0}}{SE(\\bar{Y})}\\).\nEm grandes amostras, \\(t \\sim \\mathcal{N}(0,1)\\) sob a hipótese nula.\n\n. . .\n\nQual dos conceitos vistos anteriormente garante que a estatísta \\(t\\) converge para normal padrão?\n\n\nR: Teorema Central do Limite!"
-  },
-  {
-    "objectID": "slides/lec-2.html#valor-p-p-value",
-    "href": "slides/lec-2.html#valor-p-p-value",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Valor-p (p-value)",
-    "text": "Valor-p (p-value)\n\nO valor-p é a probabilidade de observar um valor da estatística de teste tão extremo ou mais extremo do que o valor realmente observado na amostra, sob a hipótese nula.\nUm valor-p pequeno sugere que a evidência da amostra é inconsistente com a hipótese nula."
-  },
-  {
-    "objectID": "slides/lec-2.html#nível-de-significância-e-decisão",
-    "href": "slides/lec-2.html#nível-de-significância-e-decisão",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Nível de Significância e Decisão",
-    "text": "Nível de Significância e Decisão\n\n\nNível de Significância (\\(\\alpha\\)): Um limite pré-determinado (e.g., 0,10, 0,05, 0,01) para o valor-p. Representa a probabilidade de rejeitar \\(H_0\\) quando ela é verdadeira (Erro Tipo I).\nRegra de Decisão:\n\nSe valor-p \\(&lt; \\alpha\\): Rejeite \\(H_0\\). Há evidência estatística contra a hipótese nula.\nSe valor-p \\(\\ge \\alpha\\): Não rejeite \\(H_0\\). Não há evidência estatística suficiente para rejeitar a hipótese nula.\n\n\n\n. . .\n\n\n\n\n\n\nImportante\n\n\n\nNão rejeitar \\(H_0\\) não significa que \\(H_0\\) é verdadeira, apenas que os dados não fornecem evidência para rejeitá-la."
-  },
-  {
-    "objectID": "slides/lec-2.html#visualização-valor-psignificância",
-    "href": "slides/lec-2.html#visualização-valor-psignificância",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Visualização valor-p/significância",
-    "text": "Visualização valor-p/significância"
-  },
-  {
-    "objectID": "slides/lec-2.html#intervalos-de-confiança-ic",
-    "href": "slides/lec-2.html#intervalos-de-confiança-ic",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Intervalos de Confiança (IC)",
-    "text": "Intervalos de Confiança (IC)\n\nUm intervalo de confiança para a média populacional \\(\\mu_Y\\) é um intervalo de valores plausíveis para \\(\\mu_Y\\), construído a partir dos dados amostrais.\n\nUm IC de 95% para \\(\\mu_Y\\) é:\n\n\\(\\bar{Y} \\pm 1.96 \\times SE(\\bar{Y})\\) (para grandes amostras).\n\\(1.96\\) é o valor crítico da distribuição normal padrão para um nível de confiança de 95%.\n\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nUm IC de \\(X\\)% significa que, se repetirmos o processo de amostragem e construção do IC um grande número de vezes, \\(X\\)% desses intervalos conteriam o verdadeiro valor do parâmetro populacional.\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nNão significa que há \\(X\\)% de probabilidade de que o intervalo específico contenha o verdadeiro valor!\n\n\n\n\n\n\n\n\n\n\nImportante\n\n\n\nHá uma relação direta entre testes de hipóteses e intervalos de confiança: se um valor estiver fora do IC, então a hipótese nula seria rejeitada ao nível de significância definido.\n\n\n\n\n“Professor, na prova vamos ter que consultar as tabelas para fazer os testes e interpretar os resultados?”\n\n\n\n\n\n\n\n\nDica\n\n\n\nNão! Vamos usar uma regra de bolso: se o valor absoluto da estimativa for maior que o dobro do erro-padrão, o valor está fora do IC e rejeita-se \\(H_0\\)."
-  },
-  {
-    "objectID": "slides/lec-2.html#outras-distribuições",
-    "href": "slides/lec-2.html#outras-distribuições",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Outras distribuições",
-    "text": "Outras distribuições\n\n\nDistribuição Qui-quadrado (\\(\\chi^2\\)):\n\nUso: utilizada em testes de hipóteses de restrições múltiplas (e.g., Teste de Wald) e para a distribuição amostral de variâncias.\n\nDistribuição F\n\nUso: utilizada para testar hipóteses conjuntas sobre coeficientes de regressão (e.g., Teste F) e para comparar variâncias de populações.\n\nDistribuição Uniforme\n\nUso: probabilidade constante sobre um determinado intervalo. Base para amostragem aleatória e para modelagem de incerteza em alguns contextos."
-  },
-  {
-    "objectID": "slides/lec-2.html#outras-distribuições-cont.",
-    "href": "slides/lec-2.html#outras-distribuições-cont.",
-    "title": "Revisão de Probabilidade e Estatística",
-    "section": "Outras distribuições (cont.)",
-    "text": "Outras distribuições (cont.)\n\nDistribuição Bernoulli / Binomial\n\nUso: Para eventos binários ) ou para a contagem de sucessos em um número fixo de tentativas. Base para modelos de escolha discreta (e.g., Probit, Logit).\n\nDistribuição de Poisson\n\nUso: Para a contagem de eventos que ocorrem em um intervalo fixo de tempo ou espaço (e.g., número de acidentes, de patentes, de visitas a um site)."
-  },
-  {
-    "objectID": "slides/lec-1.html",
-    "href": "slides/lec-1.html",
-    "title": "Introdução ao curso",
-    "section": "",
-    "text": "Professor do IBMEC Brasília\nPesquisador do Instituto de Pesquisa Econômica Aplicada\nSecretário Adjunto da Secretaria de Economia Verde, Descarbonização e Biondústria do MDIC\nAssessor Econômico Deputada Federal Tabata Amaral (entre 2021 e Set/2025)\nMais informações em raphaelgouvea.com\n\n\n\n\n\n\nComo choques macroeconômicos e mudanças regulatórias afetam a alocação de mão de obra e a desigualdade salarial em economias em desenvolvimento?\nQual é o impacto causal de reformas na tributação sobre o consumo na evolução dos preços de bens essenciais? Como isso afeta a desigualdade de bem-estar entre diferentes faixas de renda?\nEm que medida a redistribuição de recursos via FUNDEB alterou o comportamento de investimento das redes municipais de ensino? Qual foi o impacto resultante no desempenho escolar?\n\n\n\n\n\n\nNome\nÁreas de interesse\nUma pergunta de pesquisa que gostaria de responder?\nO que você espera do curso?\n\n\n\n\n\nNeste curso, a Microeconometria não é vista apenas como um conjunto de fórmulas, mas como o instrumento de viabilização da pesquisa científica.\nO objetivo é fornecer a você as ferramentas necessárias para:\n\nResponder perguntas de modo preciso: Ir além da intuição e fornecer estimativas pontuais com rigor estatístico.\nQuantificar o desconhecido: Transformar hipóteses teóricas em evidências numéricas mensuráveis e replicáveis.\nEstabelecer Causalidade: Identificar o efeito real de uma variável sobre outra: separar causalidade de correlação.\nGerar Contrafactuais: Responder com precisão à pergunta: “O que teria acontecido se determinada política pública não tivesse sido implementada?”."
-  },
-  {
     "objectID": "slides/lec-1.html#sobre-o-professor",
     "href": "slides/lec-1.html#sobre-o-professor",
     "title": "Introdução ao curso",
@@ -455,5 +124,205 @@
     "title": "Introdução ao curso",
     "section": "Bibliografia Complementar",
     "text": "Bibliografia Complementar\nPara aprofundamento em design de pesquisa e técnicas avançadas:\n\nAngrist & Pischke (2009): Mostly Harmless Econometrics: An Empiricist’s Companion. Princeton University Press.\nCunningham (2021): Causal Inference: The Mixtape. Yale University Press.\nHuntington-Klein (2025): The Effect: An Introduction to Research Design and Causality. Chapman & Hall."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "IBM03314: Economia Internacional",
+    "section": "",
+    "text": "A seguir é apresentado o planejamento de cada aula do semestre. Este planejamento é indicativo e pode ser alterado conforme o progresso da turma.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSeção\nData\nDescrição\nTópico\nPreparação\nSlides\nHandout\nAula Prática\nAvaliação\n\n\n\n\n1\n5 agosto\nAula 1\nPlano de Ensino + Políticas de Curso\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n7 agosto\nAula 2\nRevisão de Probabilidade e Estatística\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2\n12 agosto\nAula 3\nIntrodução à Inferência Causal\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n14 agosto\nAula 4\nExperimentos Aleatórios\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n19 agosto\nAula Prática 1\nAula Prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n21 agosto\nAula Prática 1 (cont.)\nAula Prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n3\n26 agosto\nAula 5\nInferência causal baseada em regressões\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n28 agosto\nAula 6\nInferência causal baseada em regressões\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2 setembro\nAula Prática 2\nAula prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n4\n4 setembro\nAula 7\nDados em painel\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n9 setembro\nAula 8\nDados em painel\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n11 setembro\nAula Prática 3\nAula prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n5\n16 setembro\nAula 9\nVariável Depentende Limitada: LPM\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n18 setembro\nAula 10\nVariável Depentende Limitada: modelos não lineares\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n23 setembro\nRevisão\nRevisão para AP1 + Aula Prática\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n25 setembro\nAvaliação\nAvaliação Parcial 1 (AP1)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n30 setembro\nAula Prática 4\nAula prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2 outubro\nApresentações\nAvaliação Complementar (AC)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n7 outubro\nAula 11\nAULA CANCELADA - REPOSIÇÃO A DEFINIR\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n9 outubro\nAula 12\nPalestra Mostra Científica\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n6\n14 outubro\nAula 13\nVariável Instrumental: VI e MQ2E\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n16 outubro\nAula 14\nVariável Instrumental: LATE/Shift-share\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n21 outubro\nAula 15\nVariável Instrumental: Bartik\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n7\n23 outubro\nAula 16\nDiferenças-em-diferenças\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n28 outubro\nAula 17\nDiferenças-em-diferenças\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n8\n30 outubro\nAula 18\nRegressão Descontínua: sharp\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n4 novembro\nAula 19\nRegressão Descontínua: fuzzy\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n6 novembro\nAula Prática 5\nAula Prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n9 novembro\nAula Prática 6\nReposição Aula Cancela: Aula Prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n9 novembro\nAula Prática 7\nReposição Aula Cancela: Aula Prática em R\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n11 novembro\nApresentações\nAvaliação Complementar (AC)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n13 novembro\nRevisão\nRevisão de conteúdo para AP2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n18 novembro\nAvaliação\nAvaliação Parcial 2 (AP2)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n20 novembro\nFeriado\nDia da Consciência Negra\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n23 novembro\nProjeto Final\nEntrega Projeto Final\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n25 novembro\nProjeto Final\nApresentação do Projeto Final\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n27 novembro\nProjeto Final\nApresentação do Projeto Final\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2 dezembro\nAvaliação\nAvaliação Substitutiva (AS)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n4 dezembro\nFIM\nFim do Semestre Letivo",
+    "crumbs": [
+      "Cronograma"
+    ]
+  },
+  {
+    "objectID": "content.html",
+    "href": "content.html",
+    "title": "Conteúdo",
+    "section": "",
+    "text": "📖 Leia o plano de ensino\n💻 Aula 1 -Introdução a IBM02880\n\n\n\n📖 Leia os Capítulos 2 e 3 de Stock e Watson.\nou\n📖 Leia os Capítulos 3 e 4 de Huntington-Klein.\nObservação: A seção 3.5 da 4a Edição de Stock e Watson será coberta em outra aula. Esta seção não está disponível na 1a Edição.\n💻 Aula 2 - Revisão de Probabilidade e Estatística",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#introdução-ao-curso-e-revisão",
+    "href": "content.html#introdução-ao-curso-e-revisão",
+    "title": "Conteúdo",
+    "section": "",
+    "text": "📖 Leia o plano de ensino\n💻 Aula 1 -Introdução a IBM02880\n\n\n\n📖 Leia os Capítulos 2 e 3 de Stock e Watson.\nou\n📖 Leia os Capítulos 3 e 4 de Huntington-Klein.\nObservação: A seção 3.5 da 4a Edição de Stock e Watson será coberta em outra aula. Esta seção não está disponível na 1a Edição.\n💻 Aula 2 - Revisão de Probabilidade e Estatística",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#introdução-à-inferência-causal-e-experimentos",
+    "href": "content.html#introdução-à-inferência-causal-e-experimentos",
+    "title": "Conteúdo",
+    "section": "2. Introdução à Inferência Causal e Experimentos",
+    "text": "2. Introdução à Inferência Causal e Experimentos\n\nAula 3. Introdução à Inferência Causal\n📖 Leituras principais:\nCapítulo 1 de Angrist e Pischke. Mastering metrics: the path from cause to effect.\nCapítulo 13 de Stock e Watson. Introduction to econometrics. (Seção 13.1)\n📖 Leituras complementares:\nCapítulo 1 e Seções 4.1.1 a 4.1.3 de Cunningham, S. Causal Inference: the mixtape. (páginas 1-15 e 119-137).\nCapítulos 1, 2 e 5 de Huntington-Klein, N. The Effect: An Introduction to Research Design and Causality.\nCard, D. (2022). Design-Based Research in Empirical Microeconomics. American Economic Review, 112(6), 1773–1781.\n💻 Aula 3 - Introdução à Inferência Causal\n\n\nAula 4. Experimentos aleatórios\n📖 Leituras principais:\nCapítulo 1 de Angrist e Pischke. Mastering metrics: the path from cause to effect.\nSeções 3.5, 13.1 a 13.3 de Stock e Watson. Introduction to econometrics.\n📖 Leituras complementares:\nFerraz, C., & Finan, F. (2008). Exposing Corrupt Politicians: The Effects of Brazil’s Publicly Released Audits on Electoral Outcomes. Quarterly Journal of Economics, 123(2), 703–745.\nChoi, J. J., Laibson, D., & Madrian, B. C. (2010). Why Does the Law of One Price Fail? An Experiment on Index Mutual Funds. The Review of Financial Studies, 23(4), 1405–1432.\n💻 Aula 4 - Experimentos aleatórios\n\n\nAula Prática 1. Aleatorização\nPara que possamos aproveitar ao máximo as aulas práticas, será muito importante evitarmos problemas técnicos uma vez que eles tendem a consumir muito tempo da aula. Por isso, solicito que todos vocês instalem ou atualizem seus sistemas. No caso do R, precisamos pelo menos da versão R-4.5.2. Como IDE, irei utilizar o Positron em sala. Vocês podem escolher qual IDE usar, sendo as mais comuns RStudio e VSCode.\nAlém disso, a ideia é introduzir os alunos ao Quarto, um sistema gratuito para produção de trabalhos técnicos em diferentes formatos. Assim, seria muito importante que os alunos assistam os 5 primeiros minutos do vídeo abaixo antes da aula. Notem que o vídeo mostra como exportar do arquivo Quarto para um arquivo html. Em sala, exportaremos para pdf, mas os principios gerais apresentados no vídeo são os mesmos. Para exportar para pdf será necessário fazer a instalação do Tinytex. Para isso, veja a seção Prerequisites da documentação do Quarto para pdf.\n Observação: é possível assistir com legendas em português utilizando a opção de tradução automática do youtube.\n⌨️ Aula Prática",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#regressão-por-mqo",
+    "href": "content.html#regressão-por-mqo",
+    "title": "Conteúdo",
+    "section": "3. Regressão por MQO",
+    "text": "3. Regressão por MQO\n\nAula 5: Inferência causal baseada em regressões\n📖 Leituras principais:\nCapítulo 4 e 5 de Stock e Watson. Introduction to econometrics.\nObservação: Na 1a Edição de Stock e Watson, todo o conteúdo é apresentado no capítulo 4.\nCapítulo 2 de Angrist e Pischke. Mastering metrics: the path from cause to effect.\n💻 Aula 5 - Inferência causal baseada em regressões\n\n\nAula 6: Viés de variável omitida\n📖 Leituras principais:\nCapítulo 6 e 7 de Stock e Watson. Introduction to econometrics.\nObservação: Na 1a Edição de Stock e Watson, todo o conteúdo é apresentado no capítulo 5.\nCapítulo 2 e Seção 6.1 de Angrist e Pischke. Mastering metrics: the path from cause to effect.\n💻 Aula 6 - Viés de variável omitida\n\n\nAula Prática 2\n⌨️ Aula Prática",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#dados-em-painel",
+    "href": "content.html#dados-em-painel",
+    "title": "Conteúdo",
+    "section": "4. Dados em Painel",
+    "text": "4. Dados em Painel\n\nAula 7: Dados em painel: efeitos fixos\n📖 Leituras principais:\nSeções 10.1 a 10.3 de Stock e Watson. Introduction to econometrics.\n💻 Aula 7 - Dados em painel: efeitos fixos\n\n\nAula 8: Dados em painel: efeitos fixos de tempo\n📖 Leituras principais:\nSeções 10.4 a 10.7 de Stock e Watson. Introduction to econometrics.\nObservação A 1a Edição de Stock e Watson não contém material sobre desvios-padrões “clusterizados” discutido na seção 10.5 do livro da 5a Edição.\n💻 Aula 8 - Dados em painel: efeitos fixos de tempo\n\n\nAula Prática 3\n⌨️ Aula Prática",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#variável-dependente-limitada",
+    "href": "content.html#variável-dependente-limitada",
+    "title": "Conteúdo",
+    "section": "5. Variável Dependente Limitada",
+    "text": "5. Variável Dependente Limitada\n\nAula 9: Variável Dependente Binária: LPM\n📖 Leituras principais:\nSeção 11.1 de Stock e Watson. Introduction to econometrics.\n💻 Aula 9 - Variável dependente binária: modelo de probabilidade linear\n\n\nAula 10: Variável Dependente Binária: Modelos Não Lineares\n📖 Leituras principais:\nSeções 11.2 a 11.5 de Stock e Watson. Introduction to econometrics.\n💻 Aula 10 - Variável dependente binária: modelos não lineares",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#lab-4",
+    "href": "content.html#lab-4",
+    "title": "Conteúdo",
+    "section": "Aula Prática 4",
+    "text": "Aula Prática 4\n⌨️ Aula Prática",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#variáveis-instrumentais",
+    "href": "content.html#variáveis-instrumentais",
+    "title": "Conteúdo",
+    "section": "6. Variáveis Instrumentais",
+    "text": "6. Variáveis Instrumentais\n\nAula 12: Mostra Científica\n\n\nAula 13: Mostra Científica - VI e MQ2E\n📖 Leituras principais:\nCapítulo 12 de Stock e Watson. Introduction to econometrics.\nObservações: A discussão sobre testes (seção 12.3) não será cobrada em prova.\n💻 Aula 13 - Variável Instrumental\n\n\nAula 14: Variável Instrumental - LATE\n📖 Leituras principais:\n\nCapítulo 3 de Angrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\n\n💻 Aula 14 - LATE\n\n\nAula 15: Variável Instrumental - Bartik IV\n\nAutor, D., Dorn, D. e Hanson, G. (2013). The China Syndrome: Local Labor Market Effects of Import Competition in the United States. American Economic Review, 103(6): 2121–2168.\nGoldsmith-Pinkham, P., Sorkin, I. e Swift, H. (2020). Bartik Instruments: What, When, Why, and How. American Economic Review, 110(8): 2586–2624.\n\nBorusyak, Kirill, Peter Hull, and Xavier Jaravel. (2025). A Practical Guide to Shift-Share Instruments. Journal of Economic Perspectives 39 (1): 181–204.\n💻 Aula 15 - Bartik IV\n\n\nAula 16: Diferenças em diferenças\n📖 Leituras principais:\nCapítulo 5 de Angrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\nSeções 9.1, 9.2 e 9.6 (menos a subsção de inferência) de Cunningham, S. Causal Inference: the remix.\n💻 Aula 16 - Dif in Dif\n\n\nAula 17: Event-Study e adoção escalonada\n📖 Leituras principais:\nBaker, Andrew, Brantly Callaway, Scott Cunningham, Andrew Goodman-Bacon, and Pedro H. C. Sant’Anna. 2026. Difference-in-Differences Designs: A Practitioner’s Guide. Journal of Economic Literature 64 (2): 498–557.\n💻 Aula 17 - Event-Study e adoção escalonada",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "content.html#regressão-discontínua",
+    "href": "content.html#regressão-discontínua",
+    "title": "Conteúdo",
+    "section": "8. Regressão Discontínua",
+    "text": "8. Regressão Discontínua\n\nAula 18: Regressão Descontínua Sharp\n📖 Leituras principais:\n\nSeção 4.1 de Angrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\nCattaneo, M. D., Idrobo, N., & Titiunik, R. (2019). A Practical Introduction to Regression Discontinuity Designs: Foundations. Cambridge University Press.\n\n💻 Aula 18 - Regressão Descontínua: Sharp\n\n\nAula 19: Regressão Descontínua Fuzzy\n📖 Leituras principais:\n\nSeção 4.2 de Angrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\nCattaneo, M. D., Idrobo, N., & Titiunik, R. (2024). A Practical Introduction to Regression Discontinuity Designs: Extensions. Cambridge University Press.\n\n💻 Aula 19 - Regressão Discontínua: Fuzzy\n\nVolte para Cronograma ⏎",
+    "crumbs": [
+      "Conteúdo"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html",
+    "href": "plano_ensino.html",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "Professor: Raphael Gouvea\nContato: raphael.gouvea@professores.ibmec.edu.br (e-mails serão respondidos em até 2 dias úteis)\nHorário das aulas: Quartas e sextas-feiras, das 09:50 às 11:40\nLocal: A definir\nAcesso ao material da disciplina: https://estudante.ibmec.br/login ou https://www.ibm0288.raphaelgouvea.com/\n\n\n\nO curso tem como objetivo introduzir os alunos às principais técnicas de inferência causal utilizadas em economia, com ênfase na identificação e avaliação de efeitos causais em contextos empíricos.\nAo final do curso, espera-se que os estudantes compreendam os fundamentos da inferência causal, saibam formular hipóteses causais e aplicar métodos como experimentos aleatórios, diferenças-em-diferenças, variáveis instrumentais e regressões descontínuas, dentre outros.\nAlém da base teórica, o curso contará com um componente prático no qual os alunos aprenderão a implementar essas técnicas utilizando a linguagem de programação R, desenvolvendo habilidades para análise de dados e interpretação crítica de resultados empíricos.\n\n\n\nEspera-se integridade absoluta do estudante em todas as atividades acadêmicas. Integridade implica adesão firme a um conjunto de valores, sendo os mais essenciais à comunidade acadêmica baseados no conceito de honestidade em relação ao próprio esforço intelectual e ao dos outros, bem como na busca livre e aberta pelo conhecimento e na discussão em sala de aula. A integridade acadêmica é esperada não apenas em situações formais da disciplina, mas em todos os relacionamentos e interações vinculados ao processo educacional. A entrega de um trabalho por parte de um estudante indica que o trabalho é de sua autoria e toda assistência externa deve ser devidamente reconhecida.\n\n\n\nHá diversas pesquisas convincentes (veja, por exemplo, aqui, aqui, aqui ou aqui) mostrando que estudantes universitários aprendem menos e obtêm notas piores quando utilizam computadores, tablets ou celulares durante as aulas, e que o uso de computadores por um estudante também prejudica a aprendizagem dos colegas ao redor. Minha experiência pessoal confirma isso. Esses efeitos negativos ocorrem mesmo quando os computadores são utilizados exclusivamente para anotações (o que raramente acontece). Diante desse cenário, diversas universidades de ponta no Brasil e no exterior têm adotado políticas de proibição ou restrição do uso de tela (veja, por exemplo, aqui ou aqui).\nAssim, a política de uso de telas para este curso é que não será permitido o uso de computadores, tablets, celulares e quaisquer outros dispositivos similares durante as aulas expositivas! Diferentemente das aulas expositivas, o uso de computadores (mas não de celulares!) será obrigatório nas aulas práticas, pois você irá precisar dele para a realização das atividades. Se você tiver um motivo válido para utilizar seu computador ou tablet em sala (por exemplo, uma deficiência de aprendizagem), podemos discutir uma exceção.\n\n\n\n\n\nFerramentas de IA generativa (como Claude, ChatGPT e GitHub Copilot) tornaram-se parte do ecossistema de programação. No entanto, o uso dessas ferramentas em nossa disciplina deve seguir a lógica de desenvolvimento de competência. Imagine a IA como um estagiário muito rápido, mas ocasionalmente descuidado e sem profundidade teórica. Você é o editor-chefe. Se você não souber estruturar sua análise nem tiver conhecimentos gerais sobre sintaxe, não será capaz de revisar o trabalho da IA. No final, você é o único responsável por cada linha de código e cada interpretação no seu trabalho. Se utilizar IA para auxiliar na programação, você deverá declarar isso explicitamente no seu relatório, detalhando como a ferramenta foi utilizada. O uso não declarado será tratado sob a política de integridade acadêmica.\nRecomendação: Tente resolver os problemas sozinho primeiro. Se travar, use a IA para entender o erro, não para copiar a solução. O verdadeiro aprendizado em R acontece na transição entre o erro e a solução compreendida.\n\n\n\nO uso de ferramentas de IA para a redação integral ou parcial de textos (interpretações de resultados e relatórios) é estritamente proibido. Escrever não é apenas o ato de relatar um resultado, mas sim o processo fundamental de organizar o pensamento causal e testar a lógica dos seus argumentos. Delegar a escrita à IA significa abdicar da principal ferramenta de aprendizado da disciplina. Textos que apresentem as características típicas de geração automatizada (como generalizações vagas, falta de precisão teórica, estruturas circulares ou referências a conteúdos avançados não abordados na disciplina) serão avaliados com rigor, uma vez que o objetivo das avaliações é medir a sua capacidade de articular ideias e não a habilidade de um algoritmo em prever a próxima palavra provável.\n\n\n\n\nO Ibmec está comprometido com a equidade e a inclusão dos nossos alunos. Em caso de dificuldades acadêmicas, emocionais ou de adaptação, os estudantes podem contar com o apoio do setor CASA, que oferece atendimento personalizado ao longo da trajetória universitária. Para mais informações: https://blog.ibmec.br/noticias/suporte-ao-aluno-com-o-setor-casa-ibmec-insights/\n\n\n\nAs avaliações de aprendizagem do estudante serão expressas por meio das seguintes notas:\n\nAvaliação Parcial 1 (AP1): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Parcial 2 (AP2): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Continuada (AC): avaliação individual, composta por uma apresentação e um trabalho aplicado (10 pts).\nAvaliação Substitutiva (AS): avaliação individual, realizada em sala de aula e sem consulta (10 pts). A AS poderá cobrir todo o conteúdo do semestre.\n\nA nota final (NF) do aluno equivale à média ponderada das avaliações parciais AP1, AP2 e AC, com os pesos de 40%, 40% e 20%, respectivamente, ou seja:\n\\[NF = (0,4 \\times AP1) + (0,4 \\times AP2) + (0,2 \\times AC)\\]\nRespeitado o limite mínimo de frequência de 75%, será considerado aprovado o aluno que obtiver NF igual ou superior a 7 (sete).\nO aluno poderá se submeter a uma Avaliação Substitutiva (AS) nas seguintes situações:\nI. Caso tenha ficado impossibilitado de realizar uma das Avaliações Parciais; II. Caso tenha obtido NF menor do que 7 (sete); III. Caso esteja aprovado, mas deseje aumentar sua NF.\nPara os casos previstos no inciso I, a nota da AS substituirá a nota da Avaliação Parcial não realizada. Para os casos previstos nos incisos II e III, a nota da AS substituirá a nota da AP1 ou a da AP2, a que for menor.\n\n\n\n\n\n\nStock, James H., and M. Watson. Introduction to econometrics. Fourth edition, global edition. Pearson. 2020\nStock, James H., e M. Watson. Econometria. 1ª edição. Pearson. 2004 (disponível na biblioteca).\n\nObservação: A 1ª edição pode ser utilizada pelo estudante sem maiores consequências, uma vez que os conteúdos introduzidos na versão mais atual serão discutidos em sala e sinalizados pelo professor.\n\nAngrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\n\n\n\n\n\nAngrist, D. J., Pischke, J. Mostly Harmless Econometrics: An Empiricist’s Companion. 1st Edition. Princeton University Press. 2009.\nCunningham, S. Causal Inference: the mixtape. Yale University Press. 1st Edition. 2021.\nHuntington-Klein, N. The Effect: An Introduction to Research Design and Causality. Chapman & Hall. 2nd Edition. 2025.\n\n\n\n\n\nO curso está organizado em oito seções temáticas, cuja distribuição ao longo do semestre é apresentada no cronograma.\nSeção 1 – Revisão de probabilidade e estatística. Variáveis aleatórias e distribuições de probabilidade. Esperança e variância condicional, Lei dos Grandes Números e Teorema Central do Limite. Propriedades de estimadores, erro-padrão, testes de hipóteses, valor-p e intervalos de confiança.\nSeção 2 – Introdução à inferência causal e experimentos aleatórios. Desenho de pesquisa e identificação. Correlação versus causalidade. Modelo de resultados potenciais (Rubin). O problema fundamental da inferência causal. As hipóteses de SUTVA e independência condicional. Viés de seleção, aleatorização como solução. Ameaças à validade interna e externa em estudos experimentais.\nSeção 3 – Inferência causal baseada em regressões. Modelo de regressão linear simples e múltipla. Estimador de MQO e suas propriedades. Erros-padrão robustos à heterocedasticidade e inferência estatística. Viés de variável omitida. Hipóteses necessárias para interpretação causal. Hipótese de independência condicional, distinção entre controles bons e ruins e problema da multicolinearidade.\nSeção 4 – Dados em painel. Estrutura de dados em painel. Modelos em primeiras diferenças, efeitos fixos de entidade e de tempo e o modelo de efeitos fixos duplos.Hipóteses de identificação, correlação serial dos resíduos e erros-padrão clusterizados.\nSeção 5 – Variável dependente limitada. Modelo de probabilidade linear e interpretação dos coeficientes estimados. Modelos não lineares probit e logit. Estimação por máxima verossimilhança, inferência e medidas de ajuste.\nSeção 6 – Variáveis instrumentais. Condições de relevância e exogeneidade dos instrumentos. Mínimos quadrados em dois estágios (MQ2E). Identificação e sobreidentificação. Instrumento Bartik.\nSeção 7 – Diferenças-em-diferenças. Estimador DD 2x2. Hipótese de tendências paralelas e equivalência com o modelo de efeitos fixos duplos. Estimar DD 2xT (event study). Os problemas do estimador de efeitos fixos duplos sob adoção escalonada. DD com tratamento contínuo.\nSeção 8 – Regressão descontínua. Regressão discontínua sharp. Hipótese de suavidade, identificação do efeito causal local e escolha de forma funcional. Regressão discontínua fuzzy, variáveis instrumentais e testes de validação do desenho de pesquisa. Efeito tratamento local.\nClique aqui para calendário acadêmico completo do IBMEC.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#informações-gerais",
+    "href": "plano_ensino.html#informações-gerais",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "Professor: Raphael Gouvea\nContato: raphael.gouvea@professores.ibmec.edu.br (e-mails serão respondidos em até 2 dias úteis)\nHorário das aulas: Quartas e sextas-feiras, das 09:50 às 11:40\nLocal: A definir\nAcesso ao material da disciplina: https://estudante.ibmec.br/login ou https://www.ibm0288.raphaelgouvea.com/",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#aprendizado-esperado",
+    "href": "plano_ensino.html#aprendizado-esperado",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "O curso tem como objetivo introduzir os alunos às principais técnicas de inferência causal utilizadas em economia, com ênfase na identificação e avaliação de efeitos causais em contextos empíricos.\nAo final do curso, espera-se que os estudantes compreendam os fundamentos da inferência causal, saibam formular hipóteses causais e aplicar métodos como experimentos aleatórios, diferenças-em-diferenças, variáveis instrumentais e regressões descontínuas, dentre outros.\nAlém da base teórica, o curso contará com um componente prático no qual os alunos aprenderão a implementar essas técnicas utilizando a linguagem de programação R, desenvolvendo habilidades para análise de dados e interpretação crítica de resultados empíricos.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#integridade-acadêmica",
+    "href": "plano_ensino.html#integridade-acadêmica",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "Espera-se integridade absoluta do estudante em todas as atividades acadêmicas. Integridade implica adesão firme a um conjunto de valores, sendo os mais essenciais à comunidade acadêmica baseados no conceito de honestidade em relação ao próprio esforço intelectual e ao dos outros, bem como na busca livre e aberta pelo conhecimento e na discussão em sala de aula. A integridade acadêmica é esperada não apenas em situações formais da disciplina, mas em todos os relacionamentos e interações vinculados ao processo educacional. A entrega de um trabalho por parte de um estudante indica que o trabalho é de sua autoria e toda assistência externa deve ser devidamente reconhecida.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#política-de-uso-de-telas",
+    "href": "plano_ensino.html#política-de-uso-de-telas",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "Há diversas pesquisas convincentes (veja, por exemplo, aqui, aqui, aqui ou aqui) mostrando que estudantes universitários aprendem menos e obtêm notas piores quando utilizam computadores, tablets ou celulares durante as aulas, e que o uso de computadores por um estudante também prejudica a aprendizagem dos colegas ao redor. Minha experiência pessoal confirma isso. Esses efeitos negativos ocorrem mesmo quando os computadores são utilizados exclusivamente para anotações (o que raramente acontece). Diante desse cenário, diversas universidades de ponta no Brasil e no exterior têm adotado políticas de proibição ou restrição do uso de tela (veja, por exemplo, aqui ou aqui).\nAssim, a política de uso de telas para este curso é que não será permitido o uso de computadores, tablets, celulares e quaisquer outros dispositivos similares durante as aulas expositivas! Diferentemente das aulas expositivas, o uso de computadores (mas não de celulares!) será obrigatório nas aulas práticas, pois você irá precisar dele para a realização das atividades. Se você tiver um motivo válido para utilizar seu computador ou tablet em sala (por exemplo, uma deficiência de aprendizagem), podemos discutir uma exceção.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#política-de-uso-de-inteligência-artificial",
+    "href": "plano_ensino.html#política-de-uso-de-inteligência-artificial",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "Ferramentas de IA generativa (como Claude, ChatGPT e GitHub Copilot) tornaram-se parte do ecossistema de programação. No entanto, o uso dessas ferramentas em nossa disciplina deve seguir a lógica de desenvolvimento de competência. Imagine a IA como um estagiário muito rápido, mas ocasionalmente descuidado e sem profundidade teórica. Você é o editor-chefe. Se você não souber estruturar sua análise nem tiver conhecimentos gerais sobre sintaxe, não será capaz de revisar o trabalho da IA. No final, você é o único responsável por cada linha de código e cada interpretação no seu trabalho. Se utilizar IA para auxiliar na programação, você deverá declarar isso explicitamente no seu relatório, detalhando como a ferramenta foi utilizada. O uso não declarado será tratado sob a política de integridade acadêmica.\nRecomendação: Tente resolver os problemas sozinho primeiro. Se travar, use a IA para entender o erro, não para copiar a solução. O verdadeiro aprendizado em R acontece na transição entre o erro e a solução compreendida.\n\n\n\nO uso de ferramentas de IA para a redação integral ou parcial de textos (interpretações de resultados e relatórios) é estritamente proibido. Escrever não é apenas o ato de relatar um resultado, mas sim o processo fundamental de organizar o pensamento causal e testar a lógica dos seus argumentos. Delegar a escrita à IA significa abdicar da principal ferramenta de aprendizado da disciplina. Textos que apresentem as características típicas de geração automatizada (como generalizações vagas, falta de precisão teórica, estruturas circulares ou referências a conteúdos avançados não abordados na disciplina) serão avaliados com rigor, uma vez que o objetivo das avaliações é medir a sua capacidade de articular ideias e não a habilidade de um algoritmo em prever a próxima palavra provável.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#suporte-ao-aluno",
+    "href": "plano_ensino.html#suporte-ao-aluno",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "O Ibmec está comprometido com a equidade e a inclusão dos nossos alunos. Em caso de dificuldades acadêmicas, emocionais ou de adaptação, os estudantes podem contar com o apoio do setor CASA, que oferece atendimento personalizado ao longo da trajetória universitária. Para mais informações: https://blog.ibmec.br/noticias/suporte-ao-aluno-com-o-setor-casa-ibmec-insights/",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#avaliação",
+    "href": "plano_ensino.html#avaliação",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "As avaliações de aprendizagem do estudante serão expressas por meio das seguintes notas:\n\nAvaliação Parcial 1 (AP1): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Parcial 2 (AP2): avaliação individual, realizada em sala de aula e sem consulta (10 pts).\nAvaliação Continuada (AC): avaliação individual, composta por uma apresentação e um trabalho aplicado (10 pts).\nAvaliação Substitutiva (AS): avaliação individual, realizada em sala de aula e sem consulta (10 pts). A AS poderá cobrir todo o conteúdo do semestre.\n\nA nota final (NF) do aluno equivale à média ponderada das avaliações parciais AP1, AP2 e AC, com os pesos de 40%, 40% e 20%, respectivamente, ou seja:\n\\[NF = (0,4 \\times AP1) + (0,4 \\times AP2) + (0,2 \\times AC)\\]\nRespeitado o limite mínimo de frequência de 75%, será considerado aprovado o aluno que obtiver NF igual ou superior a 7 (sete).\nO aluno poderá se submeter a uma Avaliação Substitutiva (AS) nas seguintes situações:\nI. Caso tenha ficado impossibilitado de realizar uma das Avaliações Parciais; II. Caso tenha obtido NF menor do que 7 (sete); III. Caso esteja aprovado, mas deseje aumentar sua NF.\nPara os casos previstos no inciso I, a nota da AS substituirá a nota da Avaliação Parcial não realizada. Para os casos previstos nos incisos II e III, a nota da AS substituirá a nota da AP1 ou a da AP2, a que for menor.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#bibliografia",
+    "href": "plano_ensino.html#bibliografia",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "Stock, James H., and M. Watson. Introduction to econometrics. Fourth edition, global edition. Pearson. 2020\nStock, James H., e M. Watson. Econometria. 1ª edição. Pearson. 2004 (disponível na biblioteca).\n\nObservação: A 1ª edição pode ser utilizada pelo estudante sem maiores consequências, uma vez que os conteúdos introduzidos na versão mais atual serão discutidos em sala e sinalizados pelo professor.\n\nAngrist, D. J., Pischke, J. Mastering metrics: the path from cause to effect. 1st Edition. Princeton University Press. 2015.\n\n\n\n\n\nAngrist, D. J., Pischke, J. Mostly Harmless Econometrics: An Empiricist’s Companion. 1st Edition. Princeton University Press. 2009.\nCunningham, S. Causal Inference: the mixtape. Yale University Press. 1st Edition. 2021.\nHuntington-Klein, N. The Effect: An Introduction to Research Design and Causality. Chapman & Hall. 2nd Edition. 2025.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
+  },
+  {
+    "objectID": "plano_ensino.html#conteúdo-programático",
+    "href": "plano_ensino.html#conteúdo-programático",
+    "title": "Plano de Ensino",
+    "section": "",
+    "text": "O curso está organizado em oito seções temáticas, cuja distribuição ao longo do semestre é apresentada no cronograma.\nSeção 1 – Revisão de probabilidade e estatística. Variáveis aleatórias e distribuições de probabilidade. Esperança e variância condicional, Lei dos Grandes Números e Teorema Central do Limite. Propriedades de estimadores, erro-padrão, testes de hipóteses, valor-p e intervalos de confiança.\nSeção 2 – Introdução à inferência causal e experimentos aleatórios. Desenho de pesquisa e identificação. Correlação versus causalidade. Modelo de resultados potenciais (Rubin). O problema fundamental da inferência causal. As hipóteses de SUTVA e independência condicional. Viés de seleção, aleatorização como solução. Ameaças à validade interna e externa em estudos experimentais.\nSeção 3 – Inferência causal baseada em regressões. Modelo de regressão linear simples e múltipla. Estimador de MQO e suas propriedades. Erros-padrão robustos à heterocedasticidade e inferência estatística. Viés de variável omitida. Hipóteses necessárias para interpretação causal. Hipótese de independência condicional, distinção entre controles bons e ruins e problema da multicolinearidade.\nSeção 4 – Dados em painel. Estrutura de dados em painel. Modelos em primeiras diferenças, efeitos fixos de entidade e de tempo e o modelo de efeitos fixos duplos.Hipóteses de identificação, correlação serial dos resíduos e erros-padrão clusterizados.\nSeção 5 – Variável dependente limitada. Modelo de probabilidade linear e interpretação dos coeficientes estimados. Modelos não lineares probit e logit. Estimação por máxima verossimilhança, inferência e medidas de ajuste.\nSeção 6 – Variáveis instrumentais. Condições de relevância e exogeneidade dos instrumentos. Mínimos quadrados em dois estágios (MQ2E). Identificação e sobreidentificação. Instrumento Bartik.\nSeção 7 – Diferenças-em-diferenças. Estimador DD 2x2. Hipótese de tendências paralelas e equivalência com o modelo de efeitos fixos duplos. Estimar DD 2xT (event study). Os problemas do estimador de efeitos fixos duplos sob adoção escalonada. DD com tratamento contínuo.\nSeção 8 – Regressão descontínua. Regressão discontínua sharp. Hipótese de suavidade, identificação do efeito causal local e escolha de forma funcional. Regressão discontínua fuzzy, variáveis instrumentais e testes de validação do desenho de pesquisa. Efeito tratamento local.\nClique aqui para calendário acadêmico completo do IBMEC.",
+    "crumbs": [
+      "Plano de Ensino"
+    ]
   }
 ]
