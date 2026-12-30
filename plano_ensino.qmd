@@ -158,7 +158,7 @@ O curso está organizado em oito seções temáticas, cuja distribuição ao lon
 
 **Seção 8 -- Regressão descontínua.** Regressão discontínua *sharp*. Hipótese de suavidade, identificação do efeito causal local e escolha de forma funcional. Regressão discontínua *fuzzy*, variáveis instrumentais e testes de validação do desenho de pesquisa. Efeito tratamento local.
 
-[**Clique aqui**](https://www.ibm0288.raphaelgouvea.com/documents/calendario_IBMEC_2026_2.pdf) **para calendário acadêmico completo do IBMEC.**
+[**Clique aqui**](https://www.ibm0288.raphaelgouvea.com/documents/calendario_ibmec_2027_1.pdf) **para calendário acadêmico completo do IBMEC.**
 
 ::: {.content-visible when-format="typst"}
 

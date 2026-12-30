@@ -1,5 +1,5 @@
 ---
-title: "IBM03314: Economia Internacional"
+title: "IBM3314: Economia Internacional"
 subtitle: "Prof. Raphael Gouvea / 2027.1 "
 execute:
   freeze: false
